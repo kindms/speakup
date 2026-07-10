@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#4f46e5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:,">
+<title>開口練 · 單字記憶卡</title>
+<style>
+:root{
+  --bg:#f4f5fb; --card:#ffffff; --ink:#1e2235; --sub:#6b7089; --line:#e6e8f2;
+  --brand:#4f46e5; --brand2:#eef0fa;
+  --again:#dc2626; --hard:#f59e0b; --good:#16a34a; --easy:#0ea5e9;
+  --r:18px; --shadow:0 8px 26px rgba(30,34,53,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI","Microsoft JhengHei","PingFang TC",sans-serif;
+  background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+#app{max-width:560px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;padding:12px 14px 20px}
+button{font-family:inherit}
+.hidden{display:none!important}
+
+/* ---- top bar ---- */
+.topbar{display:flex;align-items:center;gap:10px}
+.bar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar>i{display:block;height:100%;width:0;background:var(--brand);border-radius:99px;transition:width .25s}
+.count{font-size:13px;font-weight:700;color:var(--sub);white-space:nowrap}
+.icon-btn{border:0;background:var(--brand2);color:var(--brand);width:34px;height:34px;border-radius:10px;
+  font-size:16px;cursor:pointer;flex:none;display:flex;align-items:center;justify-content:center}
+.stats{display:flex;gap:6px;margin:8px 0 2px;font-size:12px;font-weight:700}
+.stats span{padding:3px 8px;border-radius:8px;background:#fff;border:1px solid var(--line)}
+.stats .s-again{color:var(--again)} .stats .s-hard{color:var(--hard)}
+.stats .s-good{color:var(--good)} .stats .s-easy{color:var(--easy)}
+
+/* ---- card ---- */
+.stage{flex:1;display:flex;align-items:center;justify-content:center;padding:14px 0}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);width:100%;
+  padding:22px 20px;cursor:pointer;user-select:none;min-height:340px;display:flex;flex-direction:column;justify-content:center}
+.face-front{text-align:center}
+.word{font-size:44px;font-weight:800;letter-spacing:.5px;display:inline-flex;align-items:center;gap:12px;justify-content:center;flex-wrap:wrap}
+.spk{border:0;background:var(--brand2);color:var(--brand);width:40px;height:40px;border-radius:50%;
+  font-size:18px;cursor:pointer;flex:none}
+.hint{margin-top:18px;color:var(--sub);font-size:14px}
+.pos{color:var(--sub);font-weight:600;font-size:16px;margin-left:4px}
+
+.face-back .img{width:100%;height:170px;object-fit:cover;border-radius:12px;background:var(--line);margin-bottom:14px}
+.headline{font-size:24px;font-weight:800;margin-bottom:4px}
+.zh{font-size:18px;color:var(--ink);margin-bottom:12px}
+.blk{margin-top:12px}
+.blk h4{font-size:13px;color:var(--brand);font-weight:800;margin-bottom:5px}
+.blk .li{font-size:15px;line-height:1.55;color:var(--ink)}
+.ex{display:flex;align-items:flex-start;gap:8px;margin:5px 0}
+.ex .spk{width:30px;height:30px;font-size:14px}
+.ex .en{font-weight:600} .ex .tw{color:var(--sub);font-size:14px}
+
+/* ---- grade buttons ---- */
+.grades{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:6px}
+.grade{border:0;border-radius:14px;padding:15px 6px;font-size:16px;font-weight:800;color:#fff;cursor:pointer;transition:transform .06s}
+.grade:active{transform:scale(.96)}
+.grade small{display:block;font-size:11px;font-weight:600;opacity:.85;margin-top:2px}
+.g-again{background:var(--again)} .g-hard{background:var(--hard)}
+.g-good{background:var(--good)} .g-easy{background:var(--easy)}
+
+/* ---- screens: home / done ---- */
+.panel{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:26px 22px;text-align:center;margin:auto 0}
+.panel h1{font-size:26px;margin-bottom:6px}
+.panel p{color:var(--sub);font-size:15px;line-height:1.7;margin-bottom:6px}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:15px;font-size:17px;font-weight:800;
+  cursor:pointer;background:var(--brand);color:#fff;margin:12px 0 0}
+.btn.ghost{background:var(--brand2);color:var(--brand)}
+.btn:active{transform:scale(.98)}
+.big-num{font-size:40px;font-weight:800;color:var(--brand);margin:8px 0}
+
+/* ---- modal ---- */
+.modal{position:fixed;inset:0;background:rgba(20,22,35,.45);display:flex;align-items:center;justify-content:center;padding:20px;z-index:9}
+.modal .box{background:#fff;border-radius:16px;max-width:420px;width:100%;padding:22px;max-height:82vh;overflow:auto}
+.modal h3{margin-bottom:10px}
+.modal .row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.modal .row b{color:var(--brand)}
+.modal .k{background:var(--brand2);color:var(--brand);border-radius:6px;padding:2px 9px;font-weight:800;font-size:13px}
+
+/* ---- gamify ---- */
+.gamify{display:flex;gap:8px;margin:16px 0 6px}
+.g-item{flex:1;background:var(--brand2);border-radius:12px;padding:11px 4px;text-align:center}
+.g-num{font-size:21px;font-weight:800;color:var(--brand)}
+.g-lbl{font-size:11px;color:var(--sub);margin-top:2px}
+.xpbar{height:9px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 2px 0}
+.xpbar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#f59e0b,#f97316);transition:width .4s}
+.xp-hint{font-size:11px;color:var(--sub);text-align:right;margin:3px 4px 0}
+.today-chip{margin-left:auto;font-size:12px;font-weight:800;color:var(--good)!important;
+  background:#ecfdf3!important;border-color:#c9f0d8!important}
+.picker{width:100%;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;
+  font-size:15px;font-weight:700;color:var(--ink);margin:16px 0 2px;font-family:inherit;cursor:pointer}
+.xp-pop{position:fixed;left:50%;bottom:130px;transform:translateX(-50%);font-size:28px;font-weight:800;
+  color:var(--good);pointer-events:none;opacity:0;z-index:25}
+.xp-pop.show{animation:xppop 1s ease-out}
+@keyframes xppop{0%{opacity:0;transform:translate(-50%,12px)}18%{opacity:1}100%{opacity:0;transform:translate(-50%,-54px)}}
+.celebrate{position:fixed;inset:0;background:rgba(20,22,35,.55);display:flex;align-items:center;justify-content:center;z-index:30}
+.cel-box{position:relative;background:#fff;border-radius:20px;padding:30px 26px;text-align:center;max-width:340px;width:86%;
+  animation:celin .4s cubic-bezier(.2,1.3,.4,1)}
+@keyframes celin{0%{transform:scale(.7);opacity:0}100%{transform:scale(1);opacity:1}}
+.cel-emoji{font-size:58px;line-height:1}
+.cel-box h2{margin:8px 0 4px;font-size:23px}
+.cel-box p{color:var(--sub);margin-bottom:4px;font-size:15px}
+
+/* ---- speak (口說教練) ---- */
+.sp-card{text-align:center;gap:2px}
+.sp-label{color:var(--sub);font-size:14px;margin-bottom:10px}
+.sp-target{font-size:26px;font-weight:800;line-height:1.4;margin-bottom:10px}
+.sp-target .spk{width:34px;height:34px;font-size:15px;vertical-align:middle;margin-left:6px}
+.sp-zh{color:var(--sub);font-size:16px;margin-bottom:6px}
+.sp-result{margin-top:18px;border-top:1px dashed var(--line);padding-top:16px}
+.sp-score{font-size:52px;font-weight:800;line-height:1}
+.sp-feedback{font-size:17px;font-weight:700;margin:6px 0 12px}
+.sp-highlight{font-size:20px;line-height:1.7;font-weight:700}
+.sp-highlight .ok{color:var(--good)} .sp-highlight .miss{color:#c2c6d6}
+.sp-heard{margin-top:12px;color:var(--sub);font-size:14px}
+.sp-heard span{color:var(--ink);font-style:italic}
+.sp-controls{margin-top:6px}
+.mic{width:100%;border:0;border-radius:16px;padding:20px;font-size:19px;font-weight:800;color:#fff;
+  background:var(--brand);cursor:pointer;transition:transform .06s}
+.mic:active{transform:scale(.98)}
+.mic.listening{background:var(--again);animation:pulse 1.1s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(220,38,38,.5)}50%{box-shadow:0 0 0 16px rgba(220,38,38,0)}}
+.mic:disabled{opacity:.5;cursor:default}
+.sp-next{display:grid;grid-template-columns:1fr 1.4fr;gap:8px;margin-top:8px}
+.sp-next .btn{margin:0}
+.sp-note{font-size:12px;color:var(--sub);text-align:center;margin-top:10px;line-height:1.5}
+</style>
+</head>
+<body>
+<div id="app">
+
+  <!-- HOME -->
+  <section id="home" class="panel">
+    <h1>開口練 📚</h1>
+    <p id="home-sub">載入單字包中…</p>
+    <div class="gamify">
+      <div class="g-item"><div class="g-num" id="g-streak">0</div><div class="g-lbl">🔥 連續天數</div></div>
+      <div class="g-item"><div class="g-num" id="g-level">Lv.1</div><div class="g-lbl">⭐ 等級</div></div>
+      <div class="g-item"><div class="g-num" id="g-goal">0/20</div><div class="g-lbl">🎯 今日目標</div></div>
+    </div>
+    <div class="xpbar"><i id="xpfill"></i></div>
+    <div class="xp-hint" id="xp-hint">距離下一級還差 100 XP</div>
+    <select id="deck-picker" class="picker"></select>
+    <button class="btn" id="start-btn" disabled>📚 開始背單字</button>
+    <button class="btn" id="speak-btn" disabled style="background:var(--good)">🎤 練口說</button>
+    <button class="btn ghost" id="import-btn">匯入 CSV 單字包</button>
+    <button class="btn ghost" id="home-info-btn">使用說明</button>
+    <input type="file" id="csv-input" accept=".csv,.txt" class="hidden">
+  </section>
+
+  <!-- STUDY -->
+  <section id="study" class="hidden">
+    <div class="topbar">
+      <div class="bar"><i id="bar-fill"></i></div>
+      <span class="count" id="count">0/0</span>
+      <button class="icon-btn" id="info-btn" title="說明">ℹ</button>
+    </div>
+    <div class="stats">
+      <span class="s-again">Again <b id="st-again">0</b></span>
+      <span class="s-hard">Hard <b id="st-hard">0</b></span>
+      <span class="s-good">Good <b id="st-good">0</b></span>
+      <span class="s-easy">Easy <b id="st-easy">0</b></span>
+      <span class="today-chip" id="today-chip">🎯 0/20</span>
+    </div>
+
+    <div class="stage">
+      <div class="card" id="card">
+        <!-- FRONT -->
+        <div class="face-front" id="face-front">
+          <div class="word"><span id="f-word">word</span>
+            <button class="spk" id="f-spk" title="朗讀單字">🔊</button>
+          </div>
+          <div class="hint">點卡片（或按空白鍵）翻面</div>
+        </div>
+        <!-- BACK -->
+        <div class="face-back hidden" id="face-back">
+          <img class="img" id="b-img" alt="">
+          <div class="headline"><span id="b-word">word</span><span class="pos" id="b-pos"></span></div>
+          <div class="zh" id="b-zh"></div>
+          <div class="blk hidden" id="blk-forms"><h4>詞性變化</h4><div class="li" id="b-forms"></div></div>
+          <div class="blk hidden" id="blk-coll"><h4>搭配詞</h4><div class="li" id="b-coll"></div></div>
+          <div class="blk" id="blk-ex"><h4>例句</h4><div id="b-ex"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grades" id="grades">
+      <button class="grade g-again" data-grade="again">Again<small>1</small></button>
+      <button class="grade g-hard"  data-grade="hard">Hard<small>2</small></button>
+      <button class="grade g-good"  data-grade="good">Good<small>3</small></button>
+      <button class="grade g-easy"  data-grade="easy">Easy<small>4</small></button>
+    </div>
+  </section>
+
+  <!-- SPEAK (口說教練) -->
+  <section id="speak" class="hidden">
+    <div class="topbar">
+      <button class="icon-btn" id="sp-back" title="返回">←</button>
+      <div class="bar"><i id="sp-bar"></i></div>
+      <span class="count" id="sp-count">1/10</span>
+    </div>
+    <div class="stage">
+      <div class="card sp-card">
+        <div class="sp-label">照著唸唸看 👇</div>
+        <div class="sp-target" id="sp-target">Sentence.
+          <button class="spk" id="sp-listen" title="聽範例">🔊</button>
+        </div>
+        <div class="sp-zh" id="sp-zh"></div>
+        <div class="sp-result hidden" id="sp-result">
+          <div class="sp-score" id="sp-score">0</div>
+          <div class="sp-feedback" id="sp-feedback"></div>
+          <div class="sp-highlight" id="sp-highlight"></div>
+          <div class="sp-heard">你唸的：<span id="sp-heard"></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="sp-controls">
+      <button class="mic" id="mic-btn">🎤 點一下開始說</button>
+      <div class="sp-next hidden" id="sp-next-wrap">
+        <button class="btn ghost" id="sp-retry">再試一次</button>
+        <button class="btn" id="sp-next">下一句 →</button>
+      </div>
+      <div class="sp-note" id="sp-note"></div>
+    </div>
+  </section>
+
+  <!-- DONE -->
+  <section id="done" class="panel hidden">
+    <h1>完成練習！🎉</h1>
+    <div class="big-num" id="done-total">0</div>
+    <p>張卡片複習完畢</p>
+    <p id="done-stats"></p>
+    <button class="btn" id="restart-btn">再來一輪</button>
+  </section>
+
+</div>
+
+<!-- XP POP + CELEBRATION -->
+<div class="xp-pop" id="xp-pop"></div>
+<div class="celebrate hidden" id="celebrate">
+  <div class="cel-box">
+    <div class="cel-emoji" id="cel-emoji">🎉</div>
+    <h2 id="cel-title">達成今日目標！</h2>
+    <p id="cel-msg"></p>
+    <button class="btn" id="cel-close">太棒了</button>
+  </div>
+</div>
+
+<!-- INFO MODAL -->
+<div class="modal hidden" id="modal">
+  <div class="box">
+    <h3>使用說明</h3>
+    <div class="row"><span>空白鍵 <span class="k">Space</span></span><span>翻面</span></div>
+    <div class="row"><span><span class="k">1</span> Again</span><span><b>不記得</b>：馬上再考（插到第 2 張）</span></div>
+    <div class="row"><span><span class="k">2</span> Hard</span><span><b>很勉強</b>：插到中間再複習</span></div>
+    <div class="row"><span><span class="k">3</span> Good</span><span><b>記得</b>：移到本輪最後</span></div>
+    <div class="row"><span><span class="k">4</span> Easy</span><span><b>很熟</b>：本輪移除</span></div>
+    <p style="margin-top:14px;color:var(--sub);font-size:13px;line-height:1.6">
+      正面自動朗讀單字、翻面自動朗讀例句。發音優先用真人音檔（需連網），抓不到時用系統語音。進度自動儲存，關掉再開會接續。</p>
+    <button class="btn" id="modal-close">關閉</button>
+  </div>
+</div>
+
+<script>
+const DECK_URL = "data/decks/ceec-basic-01.json";
+const $ = id => document.getElementById(id);
+
+let deck = null;            // {meta, cards}
+let cardMap = {};           // word -> card
+let queue = [];             // remaining words
+let stats = {again:0,hard:0,good:0,easy:0};
+let total = 0;
+let flipped = false;
+let LS_KEY = "speakup:progress:default";
+
+/* ---------------- audio ---------------- */
+const audioCache = {};      // word -> HTMLAudioElement URL or null
+let voice = null;
+function pickVoice(){
+  const vs = speechSynthesis.getVoices();
+  voice = vs.find(v=>/en-US/i.test(v.lang)&&/female|natural|samantha|zira|aria/i.test(v.name))
+        || vs.find(v=>/^en/i.test(v.lang)) || null;
+}
+if('speechSynthesis' in window){ pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+function tts(text){
+  if(!('speechSynthesis' in window))return;
+  try{ speechSynthesis.cancel();
+    const u=new SpeechSynthesisUtterance(text); u.lang="en-US"; u.rate=.92; if(voice)u.voice=voice;
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+// 真人發音：執行時向免費字典 API 抓；抓不到退回 TTS
+async function playWord(word){
+  if(audioCache[word]){ new Audio(audioCache[word]).play().catch(()=>tts(word)); return; }
+  if(audioCache[word]===null){ tts(word); return; }
+  tts(word); // 先用 TTS 不等待，同時背景抓真人音檔給下次用
+  try{
+    const r=await fetch("https://api.dictionaryapi.dev/api/v2/entries/en/"+encodeURIComponent(word));
+    if(!r.ok)throw 0;
+    const d=await r.json();
+    let url=null;
+    for(const e of d) for(const p of (e.phonetics||[])) if(p.audio){ url=p.audio; break; }
+    audioCache[word]= url || null;
+  }catch(e){ audioCache[word]=null; }
+}
+
+/* ---------------- render ---------------- */
+function current(){ return cardMap[queue[0]]; }
+function renderTop(){
+  const done = total - queue.length;
+  $("bar-fill").style.width = total? (done/total*100)+"%" : "0%";
+  $("count").textContent = queue.length + "/" + total;
+  $("st-again").textContent=stats.again; $("st-hard").textContent=stats.hard;
+  $("st-good").textContent=stats.good; $("st-easy").textContent=stats.easy;
+}
+function showFront(){
+  flipped=false;
+  const c=current(); if(!c)return finish();
+  $("f-word").textContent=c.word;
+  $("face-front").classList.remove("hidden");
+  $("face-back").classList.add("hidden");
+  renderTop();
+  playWord(c.word);
+  preloadImages();
+}
+function imgURL(word){ return "https://loremflickr.com/400/300/"+encodeURIComponent(word)+"?lock="+seed(word); }
+function seed(s){ let h=0; for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0; return h%1000; }
+function preloadImages(){
+  for(let i=1;i<=3;i++){ const c=cardMap[queue[i]]; if(c){ const im=new Image(); im.src=imgURL(c.word); } }
+}
+function showBack(){
+  flipped=true;
+  const c=current(); if(!c)return;
+  $("b-img").src=imgURL(c.word);
+  $("b-word").textContent=c.word;
+  $("b-pos").textContent=c.pos?(" "+c.pos):"";
+  $("b-zh").textContent=c.zh||"";
+  // forms
+  if(c.forms&&c.forms.length){ $("blk-forms").classList.remove("hidden");
+    $("b-forms").innerHTML=c.forms.map(x=>escapeHtml(x)).join("<br>"); }
+  else $("blk-forms").classList.add("hidden");
+  // collocations
+  if(c.collocations&&c.collocations.length){ $("blk-coll").classList.remove("hidden");
+    $("b-coll").innerHTML=c.collocations.map(x=>escapeHtml(x)).join("<br>"); }
+  else $("blk-coll").classList.add("hidden");
+  // examples
+  const ex=c.examples||[];
+  $("b-ex").innerHTML = ex.map((e,i)=>
+    `<div class="ex"><button class="spk" data-say="${escapeAttr(e.en)}" title="朗讀">🔊</button>`+
+    `<div><div class="en">${escapeHtml(e.en)}</div><div class="tw">${escapeHtml(e.zh||"")}</div></div></div>`
+  ).join("");
+  $("face-front").classList.add("hidden");
+  $("face-back").classList.remove("hidden");
+  if(ex[0]) tts(ex[0].en);   // 翻面自動朗讀例句
+}
+function flip(){ flipped?showFront():showBack(); }
+
+/* ---------------- SRS grading (ANKI 簡化版) ---------------- */
+function grade(g){
+  if(!flipped) return;         // 先看過背面才能評分
+  const word=queue.shift();
+  const rest=queue;
+  stats[g]++;
+  award(g);                    // 遊戲化：加經驗值、記今日進度、檢查每日目標
+  if(g==="again")      rest.splice(Math.min(1,rest.length),0,word); // 插到第 2 張
+  else if(g==="hard")  rest.splice(Math.floor(rest.length/2),0,word); // 插到中間
+  else if(g==="good")  rest.push(word);                              // 移到最後
+  // easy: 不再插入（本輪移除）
+  save();
+  if(rest.length===0) finish(); else showFront();
+}
+
+/* ---------------- progress persistence ---------------- */
+function save(){
+  try{ localStorage.setItem(LS_KEY, JSON.stringify({queue,stats,total,ts:Date.now()})); }catch(e){}
+}
+function loadSaved(){
+  try{ const s=JSON.parse(localStorage.getItem(LS_KEY)||"null");
+    if(s&&s.queue&&s.queue.length&&s.queue.every(w=>cardMap[w])) return s; }catch(e){}
+  return null;
+}
+function clearSaved(){ try{ localStorage.removeItem(LS_KEY); }catch(e){} }
+
+/* ---------------- flow ---------------- */
+function startSession(fresh){
+  if(fresh){ queue=deck.cards.map(c=>c.word); stats={again:0,hard:0,good:0,easy:0}; total=queue.length; clearSaved(); }
+  $("home").classList.add("hidden"); $("done").classList.add("hidden");
+  $("study").classList.remove("hidden");
+  showFront();
+}
+function finish(){
+  $("study").classList.add("hidden"); $("done").classList.remove("hidden");
+  $("done-total").textContent=total;
+  $("done").querySelector("p").textContent="張卡片複習完畢";
+  $("done-stats").textContent=`Again ${stats.again}　Hard ${stats.hard}　Good ${stats.good}　Easy ${stats.easy}`;
+  $("restart-btn").textContent="再來一輪";
+  doneAction=()=>startSession(true);
+  clearSaved();
+  confetti(); sound();
+}
+let doneAction=()=>startSession(true);
+
+/* ---------------- deck loading（支援多單字包） ---------------- */
+const DECKS_INDEX = "data/decks/index.json";
+const LAST_DECK_KEY = "speakup:lastDeck";
+async function loadDeck(){
+  try{
+    const r=await fetch(DECKS_INDEX); if(!r.ok)throw 0;
+    const idx=await r.json();                       // { decks:[{id,name,file,count}] }
+    const picker=$("deck-picker");
+    picker.innerHTML=idx.decks.map(d=>`<option value="${d.file}">${d.name}（${d.count} 字）</option>`).join("");
+    picker.onchange=()=>{ localStorage.setItem(LAST_DECK_KEY,picker.value); loadPack(picker.value); };
+    const last=localStorage.getItem(LAST_DECK_KEY);
+    const pick=idx.decks.find(d=>d.file===last)? last : idx.decks[0].file;
+    picker.value=pick;
+    await loadPack(pick);
+  }catch(e){
+    // 沒有 index 就退回單一內建包
+    try{ const r=await fetch(DECK_URL); if(!r.ok)throw 0; applyDeck(await r.json()); $("deck-picker").style.display="none"; }
+    catch(e2){ $("home-sub").textContent="無法載入單字包，請用「匯入 CSV」載入，或透過網頁伺服器開啟。"; }
+  }
+}
+async function loadPack(file){
+  try{
+    const r=await fetch("data/decks/"+file); if(!r.ok)throw 0;
+    applyDeck(await r.json());
+  }catch(e){ $("home-sub").textContent="這個單字包載入失敗，換一個試試。"; }
+}
+function applyDeck(d){
+  deck=d; cardMap={}; d.cards.forEach(c=>cardMap[c.word]=c);
+  LS_KEY="speakup:progress:"+(d.meta&&d.meta.id||"default");
+  const saved=loadSaved();
+  $("home-sub").innerHTML = `<b>${d.meta.name}</b><br>${d.cards.length} 個單字`+
+     (saved? `<br><span style="color:var(--brand)">有未完成進度（剩 ${saved.queue.length} 張），將自動接續</span>`:"");
+  $("start-btn").disabled=false;
+  $("start-btn").textContent = saved? "📚 接續背單字" : "📚 開始背單字";
+  $("speak-btn").disabled=false;
+  window._saved=saved;
+  renderGamify();
+}
+
+/* ---------------- CSV import (相容影片作者格式) ---------------- */
+function parseCSV(text){
+  // 兩欄：word, 背面全文(含換行)。支援雙引號跳脫。
+  const rows=[]; let f="",row=[],q=false;
+  for(let i=0;i<text.length;i++){ const ch=text[i];
+    if(q){ if(ch=='"'){ if(text[i+1]=='"'){f+='"';i++;} else q=false; } else f+=ch; }
+    else{ if(ch=='"')q=true;
+      else if(ch==','){row.push(f);f="";}
+      else if(ch=='\n'||ch=='\r'){ if(ch=='\r'&&text[i+1]=='\n')i++; if(f!==""||row.length){row.push(f);rows.push(row);row=[];f="";} }
+      else f+=ch; }
+  }
+  if(f!==""||row.length){row.push(f);rows.push(row);}
+  return rows;
+}
+function parseBack(word,back){
+  const c={word,pos:"",zh:"",forms:[],collocations:[],examples:[]};
+  const lines=back.split(/\n/).map(s=>s.trim()).filter(Boolean);
+  let sec="head";
+  for(const ln of lines){
+    if(ln.includes("詞性變化")){sec="forms";continue;}
+    if(ln.includes("搭配詞")){sec="coll";continue;}
+    if(ln.includes("例句")){sec="ex";continue;}
+    if(sec==="head"){ const m=ln.match(/\(([^)]*)\)/); if(m)c.pos=m[1];
+      c.zh=ln.replace(new RegExp("^"+word,"i"),"").replace(/\([^)]*\)/,"").trim(); }
+    else if(sec==="forms")c.forms.push(ln);
+    else if(sec==="coll")c.collocations.push(ln);
+    else if(sec==="ex"){ const m=ln.match(/^(.*?)[（(](.*)[）)]\s*$/);
+      c.examples.push(m?{en:m[1].trim(),zh:m[2].trim()}:{en:ln,zh:""}); }
+  }
+  return c;
+}
+function importCSV(file){
+  const rd=new FileReader();
+  rd.onload=()=>{ try{
+    let t=rd.result; if(t.charCodeAt(0)===0xFEFF)t=t.slice(1); // 去 BOM
+    const rows=parseCSV(t).filter(r=>r[0]&&r[0].trim());
+    const cards=rows.map(r=>parseBack(r[0].trim(), (r[1]||"")));
+    if(!cards.length)throw 0;
+    applyDeck({meta:{id:"imported-"+Date.now(),name:file.name.replace(/\.[^.]+$/,"")},cards});
+    alert("匯入成功："+cards.length+" 個單字");
+  }catch(e){ alert("匯入失敗，請確認是影片作者格式的 CSV。"); } };
+  rd.readAsText(file,"UTF-8");
+}
+
+/* ---------------- events ---------------- */
+$("start-btn").onclick=()=>{ if(window._saved){ const s=window._saved; queue=s.queue;stats=s.stats;total=s.total; startSession(false);} else startSession(true); };
+$("restart-btn").onclick=()=>doneAction();
+$("card").onclick=e=>{ if(e.target.closest(".spk"))return; flip(); };
+$("f-spk").onclick=e=>{ e.stopPropagation(); playWord(current().word); };
+$("b-ex").addEventListener("click",e=>{ const b=e.target.closest(".spk"); if(b){ e.stopPropagation(); tts(b.dataset.say);} });
+document.querySelectorAll(".grade").forEach(b=>b.onclick=()=>grade(b.dataset.grade));
+$("import-btn").onclick=()=>$("csv-input").click();
+$("csv-input").onchange=e=>{ if(e.target.files[0])importCSV(e.target.files[0]); };
+$("info-btn").onclick=()=>$("modal").classList.remove("hidden");
+$("home-info-btn").onclick=()=>$("modal").classList.remove("hidden");
+$("modal-close").onclick=()=>$("modal").classList.add("hidden");
+$("modal").onclick=e=>{ if(e.target.id==="modal")$("modal").classList.add("hidden"); };
+document.addEventListener("keydown",e=>{
+  if(!$("study").classList.contains("hidden")){
+    if(e.code==="Space"){e.preventDefault();flip();}
+    else if(e.key==="1")grade("again"); else if(e.key==="2")grade("hard");
+    else if(e.key==="3")grade("good");  else if(e.key==="4")grade("easy");
+    else if(e.key.toLowerCase()==="i")$("modal").classList.toggle("hidden");
+  }
+});
+
+/* ---------------- helpers ---------------- */
+function escapeHtml(s){return String(s).replace(/[&<>]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[m]));}
+function escapeAttr(s){return escapeHtml(s).replace(/"/g,"&quot;");}
+
+/* ---------------- 遊戲化：經驗值 / 等級 / 連續天數 / 每日目標 ---------------- */
+const GKEY="speakup:gamify";
+const GRADE_XP={again:1,hard:2,good:3,easy:5};
+const XP_PER_LEVEL=100;
+let G={xp:0,streak:0,lastGoalDate:"",today:{date:"",reviewed:0},goal:20};
+function ymd(d){ const z=n=>String(n).padStart(2,"0"); return d.getFullYear()+"-"+z(d.getMonth()+1)+"-"+z(d.getDate()); }
+function todayStr(){ return ymd(new Date()); }
+function yesterdayStr(){ return ymd(new Date(Date.now()-86400000)); }
+function loadG(){
+  try{ const s=JSON.parse(localStorage.getItem(GKEY)); if(s)G=Object.assign(G,s);}catch(e){}
+  const t=todayStr();
+  if(!G.today || G.today.date!==t) G.today={date:t,reviewed:0};      // 跨日歸零今日進度
+  if(G.lastGoalDate && G.lastGoalDate!==t && G.lastGoalDate!==yesterdayStr()) G.streak=0; // 中斷則連續天數歸零
+  saveG();
+}
+function saveG(){ try{ localStorage.setItem(GKEY,JSON.stringify(G)); }catch(e){} }
+function level(){ return 1+Math.floor(G.xp/XP_PER_LEVEL); }
+function xpInLevel(){ return G.xp%XP_PER_LEVEL; }
+function gainXP(amount){                    // 共用：加經驗值、記今日進度、檢查每日目標，回傳是否剛達標
+  G.xp+=amount; G.today.reviewed++;
+  let met=false; const t=todayStr();
+  if(G.today.reviewed>=G.goal && G.lastGoalDate!==t){
+    G.streak=(G.lastGoalDate===yesterdayStr())? G.streak+1 : 1;
+    G.lastGoalDate=t; met=true;
+  }
+  saveG(); renderGamify(); return met;
+}
+function award(g){                          // 背單字評分後給經驗值
+  const met=gainXP(GRADE_XP[g]); xpPop("+"+GRADE_XP[g]);
+  if(met) celebrate("🎯","達成今日目標！","連續 "+G.streak+" 天　·　等級 Lv."+level());
+}
+function renderGamify(){
+  const set=(id,v)=>{ const el=$(id); if(el)el.textContent=v; };
+  set("g-streak",G.streak); set("g-level","Lv."+level()); set("g-goal",G.today.reviewed+"/"+G.goal);
+  const xf=$("xpfill"); if(xf)xf.style.width=(xpInLevel())+"%";
+  set("xp-hint","距離下一級還差 "+(XP_PER_LEVEL-xpInLevel())+" XP");
+  set("today-chip","🎯 "+G.today.reviewed+"/"+G.goal);
+}
+let xpTimer=null;
+function xpPop(text){
+  const el=$("xp-pop"); if(!el)return; el.textContent=text;
+  el.classList.remove("show"); void el.offsetWidth; el.classList.add("show");
+  clearTimeout(xpTimer); xpTimer=setTimeout(()=>el.classList.remove("show"),1000);
+}
+function confetti(){
+  const c=document.createElement("canvas");
+  c.style.cssText="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40";
+  document.body.appendChild(c);
+  const x=c.getContext("2d"); c.width=innerWidth; c.height=innerHeight;
+  const cols=["#4f46e5","#f59e0b","#16a34a","#0ea5e9","#dc2626","#ec4899"];
+  const ps=[]; for(let i=0;i<130;i++)ps.push({x:Math.random()*c.width,y:-20-Math.random()*c.height,
+    r:4+Math.random()*6,vy:2.5+Math.random()*3,vx:-1.2+Math.random()*2.4,rot:Math.random()*6,vr:-.2+Math.random()*.4,col:cols[i%cols.length]});
+  let t=0;
+  (function loop(){ x.clearRect(0,0,c.width,c.height);
+    ps.forEach(p=>{ p.y+=p.vy; p.x+=p.vx; p.rot+=p.vr;
+      x.save(); x.translate(p.x,p.y); x.rotate(p.rot); x.fillStyle=p.col; x.fillRect(-p.r/2,-p.r/2,p.r,p.r); x.restore(); });
+    t++; if(t<170)requestAnimationFrame(loop); else c.remove();
+  })();
+}
+function sound(){
+  try{ const A=new (window.AudioContext||window.webkitAudioContext)();
+    [523,659,784,1047].forEach((f,i)=>{ const o=A.createOscillator(),g=A.createGain();
+      o.type="triangle"; o.frequency.value=f; o.connect(g); g.connect(A.destination);
+      const st=A.currentTime+i*0.12;
+      g.gain.setValueAtTime(0.0001,st); g.gain.exponentialRampToValueAtTime(0.22,st+0.03);
+      g.gain.exponentialRampToValueAtTime(0.0001,st+0.35); o.start(st); o.stop(st+0.4); });
+  }catch(e){}
+}
+function celebrate(emoji,title,msg){
+  $("cel-emoji").textContent=emoji; $("cel-title").textContent=title; $("cel-msg").textContent=msg;
+  $("celebrate").classList.remove("hidden"); confetti(); sound();
+}
+$("cel-close").onclick=()=>$("celebrate").classList.add("hidden");
+
+/* ---------------- 口說教練（Step 5） ---------------- */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let spList=[], spIdx=0, spTotal=10, spRec=null, spListening=false;
+
+function buildSpeakList(){
+  const pool=[];
+  deck.cards.forEach(c=>(c.examples||[]).forEach(e=>{ if(e.en)pool.push({en:e.en,zh:e.zh||"",word:c.word}); }));
+  for(let i=pool.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [pool[i],pool[j]]=[pool[j],pool[i]]; }
+  return pool.slice(0, Math.min(spTotal, pool.length));
+}
+function openSpeak(){
+  if(!SR){ alert("此瀏覽器不支援語音辨識，口說教練建議用電腦或手機的 Chrome 開啟。"); return; }
+  spList=buildSpeakList(); spIdx=0;
+  $("home").classList.add("hidden"); $("study").classList.add("hidden"); $("done").classList.add("hidden");
+  $("speak").classList.remove("hidden");
+  showSentence();
+}
+function showSentence(){
+  const s=spList[spIdx]; if(!s)return finishSpeak();
+  $("sp-bar").style.width=(spIdx/spList.length*100)+"%";
+  $("sp-count").textContent=(spIdx+1)+"/"+spList.length;
+  $("sp-target").childNodes[0].nodeValue=s.en+" ";
+  $("sp-zh").textContent=s.zh;
+  $("sp-result").classList.add("hidden");
+  $("sp-next-wrap").classList.add("hidden");
+  $("sp-note").textContent="";
+  micState("idle");
+}
+function micState(st){
+  const b=$("mic-btn");
+  if(st==="listening"){ b.classList.add("listening"); b.textContent="🔴 聆聽中…（說完會自動停）"; b.disabled=false; }
+  else if(st==="processing"){ b.classList.remove("listening"); b.textContent="⏳ 分析中…"; b.disabled=true; }
+  else { b.classList.remove("listening"); b.textContent="🎤 點一下開始說"; b.disabled=false; }
+}
+function startRec(){
+  if(spListening)return;
+  spRec=new SR(); spRec.lang="en-US"; spRec.interimResults=false; spRec.maxAlternatives=3;
+  spListening=true; micState("listening");
+  spRec.onresult=e=>{ const alts=[]; for(let i=0;i<e.results[0].length;i++)alts.push(e.results[0][i].transcript); onHeard(alts); };
+  spRec.onerror=e=>{ spListening=false;
+    if(e.error==="not-allowed"||e.error==="service-not-allowed"){ micState("idle"); $("sp-note").textContent="🔒 請允許麥克風權限後再試。"; }
+    else if(e.error==="no-speech"){ micState("idle"); $("sp-note").textContent="沒聽到聲音，靠近麥克風再試一次。"; }
+    else micState("idle");
+  };
+  spRec.onend=()=>{ spListening=false; if($("mic-btn").classList.contains("listening"))micState("idle"); };
+  try{ spRec.start(); }catch(e){ spListening=false; micState("idle"); }
+}
+function onHeard(alts){
+  spListening=false; micState("processing");
+  const s=spList[spIdx];
+  // 口音友善：多個候選取最高分（給使用者最大善意）
+  let best=null;
+  alts.forEach(a=>{ const r=scoreSpeech(s.en,a); if(!best||r.score>best.score)best=r; });
+  setTimeout(()=>showResult(best),150);
+}
+function normalize(str){ return str.toLowerCase().replace(/[^a-z0-9'\s]/g," ").replace(/\s+/g," ").trim(); }
+function lev(a,b){
+  const m=a.length,n=b.length,d=Array.from({length:m+1},(_,i)=>[i,...Array(n).fill(0)]);
+  for(let j=0;j<=n;j++)d[0][j]=j;
+  for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)
+    d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
+  return d[m][n];
+}
+function scoreSpeech(target,heard){
+  const tw=normalize(target).split(" ").filter(Boolean);
+  const hw=normalize(heard).split(" ").filter(Boolean);
+  const used=new Array(hw.length).fill(false); let matched=0; const marks=[];
+  for(const t of tw){
+    let hit=false;
+    for(let i=0;i<hw.length;i++){ if(used[i])continue;
+      const tol=Math.max(1,Math.floor(t.length/4));           // 口音友善：容許小誤差
+      if(hw[i]===t || lev(t,hw[i])<=tol){ used[i]=true;hit=true;break; } }
+    if(hit)matched++; marks.push({w:t,ok:hit});
+  }
+  const raw=tw.length? matched/tw.length : 0;
+  const score=Math.round(Math.min(100, raw*90 + (hw.length?10:0))); // 有開口就給基本分
+  return {score,marks,heard};
+}
+function showResult(r){
+  micState("idle");
+  $("sp-score").textContent=r.score;
+  let color,msg;
+  if(r.score>=85){color="var(--good)";msg="太棒了！很流暢 🎉";}
+  else if(r.score>=70){color="var(--good)";msg="很好！大部分都對 👍";}
+  else if(r.score>=50){color="var(--hard)";msg="不錯，再唸一次會更好";}
+  else {color="var(--again)";msg="別怕，慢慢唸再試一次 💪";}
+  $("sp-score").style.color=color; $("sp-feedback").style.color=color; $("sp-feedback").textContent=msg;
+  $("sp-highlight").innerHTML=r.marks.map(m=>`<span class="${m.ok?'ok':'miss'}">${escapeHtml(m.w)}</span>`).join(" ");
+  $("sp-heard").textContent=r.heard||"（沒聽清楚）";
+  $("sp-result").classList.remove("hidden");
+  $("sp-next-wrap").classList.remove("hidden");
+  const xp=Math.max(1,Math.round(r.score/20));               // 口說也累積經驗值與每日目標
+  const met=gainXP(xp); xpPop("+"+xp);
+  if(met)celebrate("🎯","達成今日目標！","連續 "+G.streak+" 天　·　等級 Lv."+level());
+}
+function finishSpeak(){
+  $("speak").classList.add("hidden"); $("done").classList.remove("hidden");
+  $("done-total").textContent=spList.length;
+  $("done").querySelector("p").textContent="句口說練習完成";
+  $("done-stats").textContent="繼續開口，口音會越來越自然！";
+  $("restart-btn").textContent="再練一組";
+  doneAction=openSpeak;
+  confetti(); sound();
+}
+// 口說事件
+$("speak-btn").onclick=openSpeak;
+$("sp-back").onclick=()=>{ if(spListening&&spRec)spRec.abort(); $("speak").classList.add("hidden"); $("home").classList.remove("hidden"); renderGamify(); };
+$("mic-btn").onclick=()=>{ if(!spListening)startRec(); };
+$("sp-listen").onclick=e=>{ e.stopPropagation(); tts(spList[spIdx].en); };
+$("sp-retry").onclick=()=>{ $("sp-result").classList.add("hidden"); $("sp-next-wrap").classList.add("hidden"); $("sp-note").textContent=""; micState("idle"); };
+$("sp-next").onclick=()=>{ spIdx++; showSentence(); };
+
+loadG();
+renderGamify();
+loadDeck();
+</script>
+</body>
+</html>

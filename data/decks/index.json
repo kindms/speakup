@@ -1,0 +1,7 @@
+{
+  "decks": [
+    { "id": "ceec-basic-01", "name": "大考中心基礎級 · 第 1 包", "file": "ceec-basic-01.json", "count": 100 },
+    { "id": "ceec-basic-02", "name": "大考中心基礎級 · 第 2 包", "file": "ceec-basic-02.json", "count": 150 },
+    { "id": "ceec-basic-03", "name": "大考中心基礎級 · 第 3 包", "file": "ceec-basic-03.json", "count": 150 }
+  ]
+}
