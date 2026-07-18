@@ -1,0 +1,3345 @@
+{
+  "meta": {
+    "id": "ceec-basic-05",
+    "name": "大考中心基礎級 · 第 5 包",
+    "source": "大考中心高中英文參考詞彙表（基礎級）",
+    "level": "基礎級",
+    "count": 150,
+    "contentFilled": 150,
+    "note": "第 5 包：45 動 / 55 名 / 35 形 / 15 副，不與第 1~4 包重複。audio 為 null，App 執行時抓字典 API 真人音檔、退回 TTS。"
+  },
+  "cards": [
+    {
+      "word": "receive",
+      "pos": "v.",
+      "zh": "收到",
+      "forms": [],
+      "collocations": [
+        "receive a letter 收到信",
+        "receive a gift 收到禮物"
+      ],
+      "examples": [
+        {
+          "en": "I received your email.",
+          "zh": "我收到你的電子郵件了。"
+        },
+        {
+          "en": "She received many gifts.",
+          "zh": "她收到很多禮物。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "recommend",
+      "pos": "v.",
+      "zh": "推薦",
+      "forms": [],
+      "collocations": [
+        "recommend a book 推薦一本書",
+        "highly recommend 強烈推薦"
+      ],
+      "examples": [
+        {
+          "en": "Can you recommend a good movie?",
+          "zh": "你能推薦一部好電影嗎？"
+        },
+        {
+          "en": "I recommend this restaurant.",
+          "zh": "我推薦這家餐廳。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "refuse",
+      "pos": "v.",
+      "zh": "拒絕",
+      "forms": [],
+      "collocations": [
+        "refuse an offer 拒絕提議",
+        "refuse to go 拒絕去"
+      ],
+      "examples": [
+        {
+          "en": "She refused to answer.",
+          "zh": "她拒絕回答。"
+        },
+        {
+          "en": "He refused the invitation.",
+          "zh": "他拒絕了邀請。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "repair",
+      "pos": "v.",
+      "zh": "修理；(n.) 修理",
+      "forms": [],
+      "collocations": [
+        "repair a car 修車",
+        "under repair 維修中"
+      ],
+      "examples": [
+        {
+          "en": "They repaired the broken road.",
+          "zh": "他們修好了壞掉的路。"
+        },
+        {
+          "en": "My bike needs repair.",
+          "zh": "我的腳踏車需要修理。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "reply",
+      "pos": "v.",
+      "zh": "回覆；(n.) 回覆",
+      "forms": [],
+      "collocations": [
+        "reply to an email 回信",
+        "a quick reply 迅速回覆"
+      ],
+      "examples": [
+        {
+          "en": "Please reply as soon as possible.",
+          "zh": "請盡快回覆。"
+        },
+        {
+          "en": "She didn't reply to my message.",
+          "zh": "她沒回我的訊息。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "report",
+      "pos": "v.",
+      "zh": "報告、報導；(n.) 報告",
+      "forms": [
+        "reporter (n.) 記者"
+      ],
+      "collocations": [
+        "report the news 報導新聞",
+        "a book report 讀書報告"
+      ],
+      "examples": [
+        {
+          "en": "He reported the accident to the police.",
+          "zh": "他向警方報告了意外。"
+        },
+        {
+          "en": "Please hand in your report.",
+          "zh": "請交你的報告。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "rescue",
+      "pos": "v.",
+      "zh": "拯救；(n.) 救援",
+      "forms": [],
+      "collocations": [
+        "rescue a child 救孩子",
+        "a rescue team 救援隊"
+      ],
+      "examples": [
+        {
+          "en": "Firefighters rescued the cat.",
+          "zh": "消防員救出了那隻貓。"
+        },
+        {
+          "en": "They came to the rescue.",
+          "zh": "他們前來救援。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "respect",
+      "pos": "v.",
+      "zh": "尊敬；(n.) 尊敬",
+      "forms": [],
+      "collocations": [
+        "respect your parents 尊敬父母",
+        "show respect 表示尊敬"
+      ],
+      "examples": [
+        {
+          "en": "We should respect others.",
+          "zh": "我們應該尊重別人。"
+        },
+        {
+          "en": "She earned everyone's respect.",
+          "zh": "她贏得了大家的尊敬。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "rest",
+      "pos": "v.",
+      "zh": "休息；(n.) 休息",
+      "forms": [],
+      "collocations": [
+        "rest for a while 休息一下",
+        "take a rest 休息"
+      ],
+      "examples": [
+        {
+          "en": "You should rest more.",
+          "zh": "你該多休息。"
+        },
+        {
+          "en": "Let's take a short rest.",
+          "zh": "我們稍微休息一下。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "rise",
+      "pos": "v.",
+      "zh": "上升",
+      "forms": [],
+      "collocations": [
+        "the sun rises 太陽升起",
+        "prices rise 物價上漲"
+      ],
+      "examples": [
+        {
+          "en": "The sun rises in the east.",
+          "zh": "太陽從東方升起。"
+        },
+        {
+          "en": "Prices are rising fast.",
+          "zh": "物價漲得很快。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "roll",
+      "pos": "v.",
+      "zh": "滾動",
+      "forms": [],
+      "collocations": [
+        "roll down 滾下",
+        "roll the ball 滾球"
+      ],
+      "examples": [
+        {
+          "en": "The ball rolled under the table.",
+          "zh": "球滾到桌子底下。"
+        },
+        {
+          "en": "Tears rolled down her face.",
+          "zh": "淚水滾落她的臉。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "rub",
+      "pos": "v.",
+      "zh": "摩擦、揉",
+      "forms": [],
+      "collocations": [
+        "rub your eyes 揉眼睛",
+        "rub your hands 搓手"
+      ],
+      "examples": [
+        {
+          "en": "Don't rub your eyes.",
+          "zh": "別揉眼睛。"
+        },
+        {
+          "en": "He rubbed his hands to keep warm.",
+          "zh": "他搓手取暖。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "rush",
+      "pos": "v.",
+      "zh": "匆忙；(n.) 匆忙",
+      "forms": [],
+      "collocations": [
+        "rush to work 趕著上班",
+        "in a rush 匆忙"
+      ],
+      "examples": [
+        {
+          "en": "Don't rush; take your time.",
+          "zh": "別急，慢慢來。"
+        },
+        {
+          "en": "She rushed out the door.",
+          "zh": "她匆忙衝出門。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "sail",
+      "pos": "v.",
+      "zh": "航行",
+      "forms": [
+        "sailing (n.) 航行"
+      ],
+      "collocations": [
+        "sail across the sea 航行過海",
+        "sail a boat 開船"
+      ],
+      "examples": [
+        {
+          "en": "They sailed to the island.",
+          "zh": "他們航行到那座島。"
+        },
+        {
+          "en": "The ship sailed at dawn.",
+          "zh": "船在黎明啟航。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "save",
+      "pos": "v.",
+      "zh": "拯救、節省",
+      "forms": [],
+      "collocations": [
+        "save money 存錢",
+        "save a life 救人一命"
+      ],
+      "examples": [
+        {
+          "en": "She saved a lot of money.",
+          "zh": "她存了很多錢。"
+        },
+        {
+          "en": "The doctor saved his life.",
+          "zh": "醫生救了他的命。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "scream",
+      "pos": "v.",
+      "zh": "尖叫；(n.) 尖叫",
+      "forms": [],
+      "collocations": [
+        "scream loudly 大聲尖叫",
+        "a loud scream 一聲尖叫"
+      ],
+      "examples": [
+        {
+          "en": "She screamed in fear.",
+          "zh": "她害怕地尖叫。"
+        },
+        {
+          "en": "We heard a scream.",
+          "zh": "我們聽到一聲尖叫。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "search",
+      "pos": "v.",
+      "zh": "搜尋；(n.) 搜尋",
+      "forms": [],
+      "collocations": [
+        "search for 尋找",
+        "search online 上網搜尋"
+      ],
+      "examples": [
+        {
+          "en": "They searched for the lost dog.",
+          "zh": "他們尋找走失的狗。"
+        },
+        {
+          "en": "I searched everywhere for my keys.",
+          "zh": "我到處找我的鑰匙。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "seem",
+      "pos": "v.",
+      "zh": "似乎",
+      "forms": [],
+      "collocations": [
+        "seem happy 似乎很開心",
+        "it seems 看起來"
+      ],
+      "examples": [
+        {
+          "en": "She seems tired today.",
+          "zh": "她今天似乎很累。"
+        },
+        {
+          "en": "It seems like a good idea.",
+          "zh": "這似乎是個好主意。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "sell",
+      "pos": "v.",
+      "zh": "賣",
+      "forms": [],
+      "collocations": [
+        "sell fruit 賣水果",
+        "sell out 賣光"
+      ],
+      "examples": [
+        {
+          "en": "They sell fresh bread here.",
+          "zh": "他們這裡賣新鮮麵包。"
+        },
+        {
+          "en": "The tickets sold out fast.",
+          "zh": "票很快就賣光了。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "serve",
+      "pos": "v.",
+      "zh": "服務、供應",
+      "forms": [
+        "service (n.) 服務"
+      ],
+      "collocations": [
+        "serve food 供應食物",
+        "serve customers 服務顧客"
+      ],
+      "examples": [
+        {
+          "en": "They serve breakfast until ten.",
+          "zh": "他們供應早餐到十點。"
+        },
+        {
+          "en": "She served us tea.",
+          "zh": "她端茶給我們。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "shake",
+      "pos": "v.",
+      "zh": "搖動",
+      "forms": [],
+      "collocations": [
+        "shake hands 握手",
+        "shake your head 搖頭"
+      ],
+      "examples": [
+        {
+          "en": "Shake the bottle well.",
+          "zh": "把瓶子搖勻。"
+        },
+        {
+          "en": "They shook hands and smiled.",
+          "zh": "他們握手微笑。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "shine",
+      "pos": "v.",
+      "zh": "發光、照耀",
+      "forms": [],
+      "collocations": [
+        "the sun shines 陽光普照",
+        "shine brightly 閃耀"
+      ],
+      "examples": [
+        {
+          "en": "The sun is shining brightly.",
+          "zh": "陽光燦爛。"
+        },
+        {
+          "en": "Her eyes shone with joy.",
+          "zh": "她的眼睛閃著喜悅。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "shout",
+      "pos": "v.",
+      "zh": "大喊；(n.) 喊叫",
+      "forms": [],
+      "collocations": [
+        "shout for help 大喊求救",
+        "shout at 對…吼叫"
+      ],
+      "examples": [
+        {
+          "en": "Don't shout at me.",
+          "zh": "別對我吼。"
+        },
+        {
+          "en": "He shouted for help.",
+          "zh": "他大喊救命。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "sink",
+      "pos": "v.",
+      "zh": "下沉",
+      "forms": [],
+      "collocations": [
+        "sink into water 沉入水中",
+        "the ship sinks 船沉了"
+      ],
+      "examples": [
+        {
+          "en": "The boat began to sink.",
+          "zh": "船開始下沉。"
+        },
+        {
+          "en": "The stone sank quickly.",
+          "zh": "石頭很快沉下去。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "skip",
+      "pos": "v.",
+      "zh": "跳過、略過",
+      "forms": [],
+      "collocations": [
+        "skip breakfast 不吃早餐",
+        "skip a class 翹課"
+      ],
+      "examples": [
+        {
+          "en": "Don't skip breakfast.",
+          "zh": "別不吃早餐。"
+        },
+        {
+          "en": "She skipped the boring parts.",
+          "zh": "她跳過無聊的部分。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "slip",
+      "pos": "v.",
+      "zh": "滑倒、滑落",
+      "forms": [],
+      "collocations": [
+        "slip on ice 在冰上滑倒",
+        "slip away 溜走"
+      ],
+      "examples": [
+        {
+          "en": "Be careful, the floor is slippery.",
+          "zh": "小心，地板很滑。"
+        },
+        {
+          "en": "She slipped and fell.",
+          "zh": "她滑倒了。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "solve",
+      "pos": "v.",
+      "zh": "解決",
+      "forms": [],
+      "collocations": [
+        "solve a problem 解決問題",
+        "solve a puzzle 解謎"
+      ],
+      "examples": [
+        {
+          "en": "Let's solve this problem together.",
+          "zh": "我們一起解決這個問題。"
+        },
+        {
+          "en": "She solved the math question.",
+          "zh": "她解出了那道數學題。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "spell",
+      "pos": "v.",
+      "zh": "拼字",
+      "forms": [
+        "spelling (n.) 拼字"
+      ],
+      "collocations": [
+        "spell a word 拼一個字",
+        "how to spell 怎麼拼"
+      ],
+      "examples": [
+        {
+          "en": "How do you spell your name?",
+          "zh": "你的名字怎麼拼？"
+        },
+        {
+          "en": "She spelled the word correctly.",
+          "zh": "她把那個字拼對了。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "spread",
+      "pos": "v.",
+      "zh": "散布、塗抹",
+      "forms": [],
+      "collocations": [
+        "spread the news 散布消息",
+        "spread butter 塗奶油"
+      ],
+      "examples": [
+        {
+          "en": "Good news spreads fast.",
+          "zh": "好消息傳得快。"
+        },
+        {
+          "en": "She spread jam on the bread.",
+          "zh": "她在麵包上塗果醬。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "steal",
+      "pos": "v.",
+      "zh": "偷",
+      "forms": [],
+      "collocations": [
+        "steal money 偷錢",
+        "steal from 從…偷"
+      ],
+      "examples": [
+        {
+          "en": "Someone stole my bike.",
+          "zh": "有人偷了我的腳踏車。"
+        },
+        {
+          "en": "It's wrong to steal.",
+          "zh": "偷竊是不對的。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "stick",
+      "pos": "v.",
+      "zh": "黏、卡住；(n.) 棍子",
+      "forms": [],
+      "collocations": [
+        "stick to 堅持",
+        "stick a stamp 貼郵票"
+      ],
+      "examples": [
+        {
+          "en": "Stick the photo in the album.",
+          "zh": "把照片貼進相簿。"
+        },
+        {
+          "en": "The door is stuck.",
+          "zh": "門卡住了。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "strike",
+      "pos": "v.",
+      "zh": "打擊、罷工；(n.) 罷工",
+      "forms": [],
+      "collocations": [
+        "strike a ball 擊球",
+        "go on strike 罷工"
+      ],
+      "examples": [
+        {
+          "en": "Lightning struck the tree.",
+          "zh": "閃電擊中了那棵樹。"
+        },
+        {
+          "en": "The workers went on strike.",
+          "zh": "工人們罷工了。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "suggest",
+      "pos": "v.",
+      "zh": "建議",
+      "forms": [
+        "suggestion (n.) 建議"
+      ],
+      "collocations": [
+        "suggest an idea 提個建議",
+        "suggest doing 建議做…"
+      ],
+      "examples": [
+        {
+          "en": "I suggest we leave early.",
+          "zh": "我建議我們早點走。"
+        },
+        {
+          "en": "She suggested a good restaurant.",
+          "zh": "她推薦了一家好餐廳。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "support",
+      "pos": "v.",
+      "zh": "支持；(n.) 支持",
+      "forms": [],
+      "collocations": [
+        "support a team 支持一隊",
+        "support your family 養家"
+      ],
+      "examples": [
+        {
+          "en": "My family supports my dream.",
+          "zh": "我的家人支持我的夢想。"
+        },
+        {
+          "en": "Thank you for your support.",
+          "zh": "謝謝你的支持。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "suppose",
+      "pos": "v.",
+      "zh": "假設、認為",
+      "forms": [],
+      "collocations": [
+        "I suppose so 我想是吧",
+        "be supposed to 應該"
+      ],
+      "examples": [
+        {
+          "en": "I suppose you're right.",
+          "zh": "我想你是對的。"
+        },
+        {
+          "en": "You're supposed to be here at nine.",
+          "zh": "你應該九點到這裡。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "surprise",
+      "pos": "v.",
+      "zh": "使驚訝；(n.) 驚喜",
+      "forms": [
+        "surprised (adj.) 驚訝的"
+      ],
+      "collocations": [
+        "a big surprise 大驚喜",
+        "to my surprise 令我驚訝的是"
+      ],
+      "examples": [
+        {
+          "en": "The gift really surprised her.",
+          "zh": "這禮物讓她很驚喜。"
+        },
+        {
+          "en": "What a nice surprise!",
+          "zh": "好棒的驚喜！"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "survive",
+      "pos": "v.",
+      "zh": "倖存",
+      "forms": [],
+      "collocations": [
+        "survive an accident 從意外中生還",
+        "survive the winter 熬過冬天"
+      ],
+      "examples": [
+        {
+          "en": "They survived the storm.",
+          "zh": "他們在暴風雨中生還。"
+        },
+        {
+          "en": "Few plants survive the cold.",
+          "zh": "很少植物能熬過寒冷。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "swing",
+      "pos": "v.",
+      "zh": "搖擺；(n.) 鞦韆",
+      "forms": [],
+      "collocations": [
+        "swing back and forth 前後搖擺",
+        "sit on a swing 坐鞦韆"
+      ],
+      "examples": [
+        {
+          "en": "The children are on the swings.",
+          "zh": "孩子們在盪鞦韆。"
+        },
+        {
+          "en": "The gate swung open.",
+          "zh": "大門盪開了。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "taste",
+      "pos": "v.",
+      "zh": "品嚐；(n.) 味道",
+      "forms": [
+        "tasty (adj.) 美味的"
+      ],
+      "collocations": [
+        "taste good 好吃",
+        "a sweet taste 甜味"
+      ],
+      "examples": [
+        {
+          "en": "This cake tastes great.",
+          "zh": "這蛋糕很好吃。"
+        },
+        {
+          "en": "Can I taste it?",
+          "zh": "我可以嚐嚐嗎？"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "throw",
+      "pos": "v.",
+      "zh": "丟、扔",
+      "forms": [],
+      "collocations": [
+        "throw a ball 丟球",
+        "throw away 丟掉"
+      ],
+      "examples": [
+        {
+          "en": "Don't throw trash on the ground.",
+          "zh": "別把垃圾丟在地上。"
+        },
+        {
+          "en": "He threw the ball to me.",
+          "zh": "他把球丟給我。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "tie",
+      "pos": "v.",
+      "zh": "綁；(n.) 領帶",
+      "forms": [],
+      "collocations": [
+        "tie your shoes 綁鞋帶",
+        "wear a tie 打領帶"
+      ],
+      "examples": [
+        {
+          "en": "Tie your shoelaces.",
+          "zh": "綁好你的鞋帶。"
+        },
+        {
+          "en": "He wore a red tie.",
+          "zh": "他打了條紅領帶。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "touch",
+      "pos": "v.",
+      "zh": "觸摸；(n.) 觸摸",
+      "forms": [],
+      "collocations": [
+        "touch gently 輕輕觸摸",
+        "don't touch 別碰"
+      ],
+      "examples": [
+        {
+          "en": "Please don't touch the paintings.",
+          "zh": "請別碰畫作。"
+        },
+        {
+          "en": "The soft blanket is nice to touch.",
+          "zh": "這柔軟的毯子摸起來很舒服。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "train",
+      "pos": "v.",
+      "zh": "訓練",
+      "forms": [
+        "training (n.) 訓練"
+      ],
+      "collocations": [
+        "train hard 努力訓練",
+        "train a dog 訓練狗"
+      ],
+      "examples": [
+        {
+          "en": "Athletes train every day.",
+          "zh": "運動員每天訓練。"
+        },
+        {
+          "en": "She trained her dog well.",
+          "zh": "她把狗訓練得很好。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "treat",
+      "pos": "v.",
+      "zh": "對待、招待、治療",
+      "forms": [],
+      "collocations": [
+        "treat someone well 善待某人",
+        "treat a patient 治療病人"
+      ],
+      "examples": [
+        {
+          "en": "Treat others with kindness.",
+          "zh": "以善意對待他人。"
+        },
+        {
+          "en": "The doctor treated her wound.",
+          "zh": "醫生治療了她的傷口。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "trust",
+      "pos": "v.",
+      "zh": "信任；(n.) 信任",
+      "forms": [],
+      "collocations": [
+        "trust someone 信任某人",
+        "build trust 建立信任"
+      ],
+      "examples": [
+        {
+          "en": "I trust you completely.",
+          "zh": "我完全信任你。"
+        },
+        {
+          "en": "Trust takes time to build.",
+          "zh": "信任需要時間建立。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "toy",
+      "pos": "n.",
+      "zh": "玩具",
+      "forms": [],
+      "collocations": [
+        "a new toy 新玩具",
+        "play with toys 玩玩具"
+      ],
+      "examples": [
+        {
+          "en": "The child loves his toys.",
+          "zh": "孩子喜歡他的玩具。"
+        },
+        {
+          "en": "Put away your toys.",
+          "zh": "收好你的玩具。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "traffic",
+      "pos": "n.",
+      "zh": "交通",
+      "forms": [],
+      "collocations": [
+        "heavy traffic 交通壅塞",
+        "traffic lights 紅綠燈"
+      ],
+      "examples": [
+        {
+          "en": "The traffic is bad today.",
+          "zh": "今天交通很糟。"
+        },
+        {
+          "en": "We were stuck in traffic.",
+          "zh": "我們塞在車陣裡。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "tower",
+      "pos": "n.",
+      "zh": "塔",
+      "forms": [],
+      "collocations": [
+        "a tall tower 高塔",
+        "a clock tower 鐘塔"
+      ],
+      "examples": [
+        {
+          "en": "The tower is very tall.",
+          "zh": "這座塔很高。"
+        },
+        {
+          "en": "We climbed to the top of the tower.",
+          "zh": "我們爬到塔頂。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "tradition",
+      "pos": "n.",
+      "zh": "傳統",
+      "forms": [
+        "traditional (adj.) 傳統的"
+      ],
+      "collocations": [
+        "an old tradition 古老的傳統",
+        "a family tradition 家庭傳統"
+      ],
+      "examples": [
+        {
+          "en": "It's a local tradition.",
+          "zh": "這是當地的傳統。"
+        },
+        {
+          "en": "We keep this tradition every year.",
+          "zh": "我們每年都保持這個傳統。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "tree",
+      "pos": "n.",
+      "zh": "樹",
+      "forms": [],
+      "collocations": [
+        "a tall tree 高樹",
+        "climb a tree 爬樹"
+      ],
+      "examples": [
+        {
+          "en": "Birds live in the tree.",
+          "zh": "鳥住在樹上。"
+        },
+        {
+          "en": "They planted a tree together.",
+          "zh": "他們一起種了棵樹。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "trip",
+      "pos": "n.",
+      "zh": "旅行",
+      "forms": [],
+      "collocations": [
+        "a business trip 出差",
+        "take a trip 去旅行"
+      ],
+      "examples": [
+        {
+          "en": "We took a trip to the beach.",
+          "zh": "我們去海邊旅行。"
+        },
+        {
+          "en": "Have a nice trip!",
+          "zh": "旅途愉快！"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "trouble",
+      "pos": "n.",
+      "zh": "麻煩",
+      "forms": [],
+      "collocations": [
+        "in trouble 陷入麻煩",
+        "cause trouble 惹麻煩"
+      ],
+      "examples": [
+        {
+          "en": "He is in big trouble.",
+          "zh": "他有大麻煩了。"
+        },
+        {
+          "en": "Sorry to trouble you.",
+          "zh": "抱歉打擾你了。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "truck",
+      "pos": "n.",
+      "zh": "卡車",
+      "forms": [],
+      "collocations": [
+        "a big truck 大卡車",
+        "a delivery truck 送貨卡車"
+      ],
+      "examples": [
+        {
+          "en": "The truck is full of boxes.",
+          "zh": "卡車裝滿了箱子。"
+        },
+        {
+          "en": "A truck blocked the road.",
+          "zh": "一輛卡車擋住了路。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "umbrella",
+      "pos": "n.",
+      "zh": "雨傘",
+      "forms": [],
+      "collocations": [
+        "open an umbrella 撐傘",
+        "bring an umbrella 帶傘"
+      ],
+      "examples": [
+        {
+          "en": "Take an umbrella; it's raining.",
+          "zh": "帶把傘，下雨了。"
+        },
+        {
+          "en": "I left my umbrella on the bus.",
+          "zh": "我把傘忘在公車上。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "uncle",
+      "pos": "n.",
+      "zh": "叔叔、舅舅",
+      "forms": [],
+      "collocations": [
+        "my uncle 我叔叔",
+        "a kind uncle 親切的叔叔"
+      ],
+      "examples": [
+        {
+          "en": "My uncle lives in Canada.",
+          "zh": "我叔叔住在加拿大。"
+        },
+        {
+          "en": "We visited our uncle.",
+          "zh": "我們去看叔叔。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "uniform",
+      "pos": "n.",
+      "zh": "制服",
+      "forms": [],
+      "collocations": [
+        "a school uniform 校服",
+        "wear a uniform 穿制服"
+      ],
+      "examples": [
+        {
+          "en": "Students wear uniforms here.",
+          "zh": "這裡的學生穿制服。"
+        },
+        {
+          "en": "The nurse's uniform is white.",
+          "zh": "護士的制服是白色的。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "valley",
+      "pos": "n.",
+      "zh": "山谷",
+      "forms": [],
+      "collocations": [
+        "a green valley 綠色山谷",
+        "a deep valley 深谷"
+      ],
+      "examples": [
+        {
+          "en": "A river runs through the valley.",
+          "zh": "一條河流過山谷。"
+        },
+        {
+          "en": "The valley is full of flowers.",
+          "zh": "山谷裡開滿了花。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "vegetable",
+      "pos": "n.",
+      "zh": "蔬菜",
+      "forms": [],
+      "collocations": [
+        "fresh vegetables 新鮮蔬菜",
+        "eat vegetables 吃蔬菜"
+      ],
+      "examples": [
+        {
+          "en": "Eat more vegetables.",
+          "zh": "多吃蔬菜。"
+        },
+        {
+          "en": "She grows vegetables in her garden.",
+          "zh": "她在菜園種菜。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "view",
+      "pos": "n.",
+      "zh": "景色、看法",
+      "forms": [],
+      "collocations": [
+        "a beautiful view 美景",
+        "in my view 依我看"
+      ],
+      "examples": [
+        {
+          "en": "The view from here is amazing.",
+          "zh": "從這裡看出去的景色很美。"
+        },
+        {
+          "en": "In my view, he is right.",
+          "zh": "依我看，他是對的。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "village",
+      "pos": "n.",
+      "zh": "村莊",
+      "forms": [],
+      "collocations": [
+        "a small village 小村莊",
+        "live in a village 住在村裡"
+      ],
+      "examples": [
+        {
+          "en": "She lives in a quiet village.",
+          "zh": "她住在一個安靜的村莊。"
+        },
+        {
+          "en": "The village is near the mountains.",
+          "zh": "這村莊靠近山。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "visitor",
+      "pos": "n.",
+      "zh": "訪客",
+      "forms": [],
+      "collocations": [
+        "a special visitor 特別的訪客",
+        "welcome visitors 歡迎訪客"
+      ],
+      "examples": [
+        {
+          "en": "We had many visitors today.",
+          "zh": "我們今天有很多訪客。"
+        },
+        {
+          "en": "The museum welcomes visitors.",
+          "zh": "博物館歡迎參觀者。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "voice",
+      "pos": "n.",
+      "zh": "聲音、嗓音",
+      "forms": [],
+      "collocations": [
+        "a loud voice 大嗓門",
+        "a soft voice 輕柔的聲音"
+      ],
+      "examples": [
+        {
+          "en": "She has a beautiful voice.",
+          "zh": "她有副好嗓子。"
+        },
+        {
+          "en": "He spoke in a low voice.",
+          "zh": "他低聲說話。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "wall",
+      "pos": "n.",
+      "zh": "牆",
+      "forms": [],
+      "collocations": [
+        "a high wall 高牆",
+        "on the wall 在牆上"
+      ],
+      "examples": [
+        {
+          "en": "There is a picture on the wall.",
+          "zh": "牆上有幅畫。"
+        },
+        {
+          "en": "They painted the wall white.",
+          "zh": "他們把牆漆成白色。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "war",
+      "pos": "n.",
+      "zh": "戰爭",
+      "forms": [],
+      "collocations": [
+        "win a war 打贏戰爭",
+        "during the war 戰爭期間"
+      ],
+      "examples": [
+        {
+          "en": "War brings great suffering.",
+          "zh": "戰爭帶來巨大的苦難。"
+        },
+        {
+          "en": "The two countries went to war.",
+          "zh": "兩國開戰了。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "wave",
+      "pos": "n.",
+      "zh": "波浪；(v.) 揮手",
+      "forms": [],
+      "collocations": [
+        "a big wave 大浪",
+        "wave goodbye 揮手道別"
+      ],
+      "examples": [
+        {
+          "en": "Big waves hit the beach.",
+          "zh": "大浪拍打著海灘。"
+        },
+        {
+          "en": "She waved to her friends.",
+          "zh": "她向朋友揮手。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "way",
+      "pos": "n.",
+      "zh": "方法、路",
+      "forms": [],
+      "collocations": [
+        "the right way 正確的方法",
+        "on the way 在路上"
+      ],
+      "examples": [
+        {
+          "en": "Can you show me the way?",
+          "zh": "你能告訴我怎麼走嗎？"
+        },
+        {
+          "en": "There must be a better way.",
+          "zh": "一定有更好的辦法。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "wedding",
+      "pos": "n.",
+      "zh": "婚禮",
+      "forms": [],
+      "collocations": [
+        "a wedding party 婚宴",
+        "attend a wedding 參加婚禮"
+      ],
+      "examples": [
+        {
+          "en": "We went to their wedding.",
+          "zh": "我們去了他們的婚禮。"
+        },
+        {
+          "en": "The wedding was beautiful.",
+          "zh": "婚禮很美。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "week",
+      "pos": "n.",
+      "zh": "週",
+      "forms": [],
+      "collocations": [
+        "next week 下週",
+        "once a week 一週一次"
+      ],
+      "examples": [
+        {
+          "en": "I'll see you next week.",
+          "zh": "我下週見你。"
+        },
+        {
+          "en": "She exercises three times a week.",
+          "zh": "她一週運動三次。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "weekend",
+      "pos": "n.",
+      "zh": "週末",
+      "forms": [],
+      "collocations": [
+        "on the weekend 在週末",
+        "a long weekend 連假"
+      ],
+      "examples": [
+        {
+          "en": "What are your weekend plans?",
+          "zh": "你週末有什麼計畫？"
+        },
+        {
+          "en": "We relax on the weekend.",
+          "zh": "我們週末放鬆。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "wheel",
+      "pos": "n.",
+      "zh": "輪子",
+      "forms": [],
+      "collocations": [
+        "a car wheel 車輪",
+        "behind the wheel 開車"
+      ],
+      "examples": [
+        {
+          "en": "One wheel is broken.",
+          "zh": "一個輪子壞了。"
+        },
+        {
+          "en": "Keep your hands on the wheel.",
+          "zh": "手握好方向盤。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "wife",
+      "pos": "n.",
+      "zh": "妻子",
+      "forms": [],
+      "collocations": [
+        "my wife 我太太",
+        "a good wife 好妻子"
+      ],
+      "examples": [
+        {
+          "en": "His wife is a teacher.",
+          "zh": "他太太是老師。"
+        },
+        {
+          "en": "They have been husband and wife for years.",
+          "zh": "他們結為夫妻多年。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "wind",
+      "pos": "n.",
+      "zh": "風",
+      "forms": [
+        "windy (adj.) 多風的"
+      ],
+      "collocations": [
+        "a strong wind 強風",
+        "the cold wind 冷風"
+      ],
+      "examples": [
+        {
+          "en": "The wind is blowing hard.",
+          "zh": "風吹得很大。"
+        },
+        {
+          "en": "A cold wind blew all day.",
+          "zh": "冷風吹了一整天。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "window",
+      "pos": "n.",
+      "zh": "窗戶",
+      "forms": [],
+      "collocations": [
+        "open the window 開窗",
+        "a broken window 破窗"
+      ],
+      "examples": [
+        {
+          "en": "Please open the window.",
+          "zh": "請開窗。"
+        },
+        {
+          "en": "She looked out the window.",
+          "zh": "她望向窗外。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "wing",
+      "pos": "n.",
+      "zh": "翅膀",
+      "forms": [],
+      "collocations": [
+        "a bird's wings 鳥的翅膀",
+        "spread its wings 展翅"
+      ],
+      "examples": [
+        {
+          "en": "The bird spread its wings.",
+          "zh": "鳥展開翅膀。"
+        },
+        {
+          "en": "The plane's wing is very long.",
+          "zh": "飛機的機翼很長。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "winter",
+      "pos": "n.",
+      "zh": "冬天",
+      "forms": [],
+      "collocations": [
+        "in winter 在冬天",
+        "a cold winter 寒冷的冬天"
+      ],
+      "examples": [
+        {
+          "en": "It snows a lot in winter.",
+          "zh": "冬天常下雪。"
+        },
+        {
+          "en": "Winter is my favorite season.",
+          "zh": "冬天是我最愛的季節。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "wolf",
+      "pos": "n.",
+      "zh": "狼",
+      "forms": [],
+      "collocations": [
+        "a hungry wolf 飢餓的狼",
+        "a pack of wolves 一群狼"
+      ],
+      "examples": [
+        {
+          "en": "The wolf howled at the moon.",
+          "zh": "狼對著月亮嚎叫。"
+        },
+        {
+          "en": "Wolves live in the forest.",
+          "zh": "狼住在森林裡。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "woman",
+      "pos": "n.",
+      "zh": "女人",
+      "forms": [],
+      "collocations": [
+        "a young woman 年輕女子",
+        "a kind woman 善良的女人"
+      ],
+      "examples": [
+        {
+          "en": "The woman smiled at us.",
+          "zh": "那女人對我們微笑。"
+        },
+        {
+          "en": "She is a strong woman.",
+          "zh": "她是個堅強的女人。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "wood",
+      "pos": "n.",
+      "zh": "木頭",
+      "forms": [
+        "wooden (adj.) 木製的"
+      ],
+      "collocations": [
+        "made of wood 木製的",
+        "a piece of wood 一塊木頭"
+      ],
+      "examples": [
+        {
+          "en": "The table is made of wood.",
+          "zh": "這桌子是木頭做的。"
+        },
+        {
+          "en": "We collected wood for the fire.",
+          "zh": "我們撿柴生火。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "word",
+      "pos": "n.",
+      "zh": "字、話",
+      "forms": [],
+      "collocations": [
+        "a new word 新字",
+        "keep your word 守信"
+      ],
+      "examples": [
+        {
+          "en": "I don't know this word.",
+          "zh": "我不認識這個字。"
+        },
+        {
+          "en": "He always keeps his word.",
+          "zh": "他總是信守承諾。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "world",
+      "pos": "n.",
+      "zh": "世界",
+      "forms": [],
+      "collocations": [
+        "around the world 環遊世界",
+        "the whole world 全世界"
+      ],
+      "examples": [
+        {
+          "en": "She wants to travel the world.",
+          "zh": "她想環遊世界。"
+        },
+        {
+          "en": "It's the tallest building in the world.",
+          "zh": "那是世界最高的建築。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "writer",
+      "pos": "n.",
+      "zh": "作家",
+      "forms": [],
+      "collocations": [
+        "a famous writer 有名的作家",
+        "become a writer 成為作家"
+      ],
+      "examples": [
+        {
+          "en": "She is a well-known writer.",
+          "zh": "她是知名作家。"
+        },
+        {
+          "en": "He wants to be a writer.",
+          "zh": "他想當作家。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "yard",
+      "pos": "n.",
+      "zh": "院子",
+      "forms": [],
+      "collocations": [
+        "a back yard 後院",
+        "play in the yard 在院子玩"
+      ],
+      "examples": [
+        {
+          "en": "The kids are playing in the yard.",
+          "zh": "孩子們在院子玩。"
+        },
+        {
+          "en": "Our yard is full of flowers.",
+          "zh": "我們的院子開滿了花。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "year",
+      "pos": "n.",
+      "zh": "年",
+      "forms": [],
+      "collocations": [
+        "this year 今年",
+        "every year 每年"
+      ],
+      "examples": [
+        {
+          "en": "Happy New Year!",
+          "zh": "新年快樂！"
+        },
+        {
+          "en": "We meet once a year.",
+          "zh": "我們一年見一次面。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "zoo",
+      "pos": "n.",
+      "zh": "動物園",
+      "forms": [],
+      "collocations": [
+        "go to the zoo 去動物園",
+        "animals at the zoo 動物園的動物"
+      ],
+      "examples": [
+        {
+          "en": "We saw pandas at the zoo.",
+          "zh": "我們在動物園看到熊貓。"
+        },
+        {
+          "en": "The zoo is open on weekends.",
+          "zh": "動物園週末開放。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "address",
+      "pos": "n.",
+      "zh": "地址",
+      "forms": [],
+      "collocations": [
+        "a home address 住址",
+        "an email address 電子郵件地址"
+      ],
+      "examples": [
+        {
+          "en": "What's your address?",
+          "zh": "你的地址是什麼？"
+        },
+        {
+          "en": "Please write your address here.",
+          "zh": "請在這裡寫下地址。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "adult",
+      "pos": "n.",
+      "zh": "成人；(adj.) 成年的",
+      "forms": [],
+      "collocations": [
+        "a young adult 年輕人",
+        "adults only 僅限成人"
+      ],
+      "examples": [
+        {
+          "en": "This movie is for adults.",
+          "zh": "這部電影是給成人看的。"
+        },
+        {
+          "en": "Children must come with an adult.",
+          "zh": "兒童須由成人陪同。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "adventure",
+      "pos": "n.",
+      "zh": "冒險",
+      "forms": [],
+      "collocations": [
+        "a great adventure 精彩的冒險",
+        "an adventure story 冒險故事"
+      ],
+      "examples": [
+        {
+          "en": "Life is a great adventure.",
+          "zh": "人生是一場精彩的冒險。"
+        },
+        {
+          "en": "They went on an adventure.",
+          "zh": "他們去冒險了。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "age",
+      "pos": "n.",
+      "zh": "年齡",
+      "forms": [],
+      "collocations": [
+        "at the age of 在…歲時",
+        "old age 老年"
+      ],
+      "examples": [
+        {
+          "en": "What's your age?",
+          "zh": "你幾歲？"
+        },
+        {
+          "en": "She started painting at a young age.",
+          "zh": "她很小就開始畫畫。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "airplane",
+      "pos": "n.",
+      "zh": "飛機",
+      "forms": [],
+      "collocations": [
+        "by airplane 搭飛機",
+        "a paper airplane 紙飛機"
+      ],
+      "examples": [
+        {
+          "en": "We flew to Japan by airplane.",
+          "zh": "我們搭飛機去日本。"
+        },
+        {
+          "en": "The airplane is taking off.",
+          "zh": "飛機正在起飛。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "alarm",
+      "pos": "n.",
+      "zh": "鬧鐘、警報",
+      "forms": [],
+      "collocations": [
+        "set an alarm 設鬧鐘",
+        "a fire alarm 火警警報"
+      ],
+      "examples": [
+        {
+          "en": "My alarm didn't go off.",
+          "zh": "我的鬧鐘沒響。"
+        },
+        {
+          "en": "The fire alarm rang loudly.",
+          "zh": "火警警報大響。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "album",
+      "pos": "n.",
+      "zh": "相簿、專輯",
+      "forms": [],
+      "collocations": [
+        "a photo album 相簿",
+        "a new album 新專輯"
+      ],
+      "examples": [
+        {
+          "en": "She showed me her photo album.",
+          "zh": "她給我看她的相簿。"
+        },
+        {
+          "en": "The band released a new album.",
+          "zh": "樂團發行了新專輯。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "angel",
+      "pos": "n.",
+      "zh": "天使",
+      "forms": [],
+      "collocations": [
+        "a guardian angel 守護天使",
+        "like an angel 像天使"
+      ],
+      "examples": [
+        {
+          "en": "She sings like an angel.",
+          "zh": "她唱歌像天使。"
+        },
+        {
+          "en": "The child looks like a little angel.",
+          "zh": "這孩子看起來像小天使。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "ant",
+      "pos": "n.",
+      "zh": "螞蟻",
+      "forms": [],
+      "collocations": [
+        "a busy ant 忙碌的螞蟻",
+        "a line of ants 一列螞蟻"
+      ],
+      "examples": [
+        {
+          "en": "Ants are very hardworking.",
+          "zh": "螞蟻很勤勞。"
+        },
+        {
+          "en": "There are ants on the table.",
+          "zh": "桌上有螞蟻。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "apple",
+      "pos": "n.",
+      "zh": "蘋果",
+      "forms": [],
+      "collocations": [
+        "a red apple 紅蘋果",
+        "an apple a day 一天一蘋果"
+      ],
+      "examples": [
+        {
+          "en": "An apple a day keeps the doctor away.",
+          "zh": "一天一蘋果，醫生遠離我。"
+        },
+        {
+          "en": "She ate a juicy apple.",
+          "zh": "她吃了顆多汁的蘋果。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "army",
+      "pos": "n.",
+      "zh": "軍隊",
+      "forms": [],
+      "collocations": [
+        "join the army 從軍",
+        "a strong army 強大的軍隊"
+      ],
+      "examples": [
+        {
+          "en": "He joined the army at eighteen.",
+          "zh": "他十八歲從軍。"
+        },
+        {
+          "en": "The army protects the country.",
+          "zh": "軍隊保衛國家。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "arrow",
+      "pos": "n.",
+      "zh": "箭、箭頭",
+      "forms": [],
+      "collocations": [
+        "shoot an arrow 射箭",
+        "follow the arrow 跟著箭頭"
+      ],
+      "examples": [
+        {
+          "en": "Follow the arrows to the exit.",
+          "zh": "跟著箭頭走到出口。"
+        },
+        {
+          "en": "He shot an arrow at the target.",
+          "zh": "他朝目標射了一箭。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "basket",
+      "pos": "n.",
+      "zh": "籃子",
+      "forms": [],
+      "collocations": [
+        "a fruit basket 水果籃",
+        "a shopping basket 購物籃"
+      ],
+      "examples": [
+        {
+          "en": "She filled the basket with apples.",
+          "zh": "她把籃子裝滿蘋果。"
+        },
+        {
+          "en": "Put the bread in the basket.",
+          "zh": "把麵包放進籃子。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "bathroom",
+      "pos": "n.",
+      "zh": "浴室、廁所",
+      "forms": [],
+      "collocations": [
+        "go to the bathroom 上廁所",
+        "a clean bathroom 乾淨的浴室"
+      ],
+      "examples": [
+        {
+          "en": "Where is the bathroom?",
+          "zh": "廁所在哪裡？"
+        },
+        {
+          "en": "The bathroom is down the hall.",
+          "zh": "廁所在走廊盡頭。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "bean",
+      "pos": "n.",
+      "zh": "豆子",
+      "forms": [],
+      "collocations": [
+        "green beans 四季豆",
+        "a can of beans 一罐豆子"
+      ],
+      "examples": [
+        {
+          "en": "I like green beans.",
+          "zh": "我喜歡四季豆。"
+        },
+        {
+          "en": "Beans are good for you.",
+          "zh": "豆子對你有益。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "bear",
+      "pos": "n.",
+      "zh": "熊",
+      "forms": [],
+      "collocations": [
+        "a big bear 大熊",
+        "a teddy bear 泰迪熊"
+      ],
+      "examples": [
+        {
+          "en": "We saw a bear in the forest.",
+          "zh": "我們在森林看到一隻熊。"
+        },
+        {
+          "en": "She sleeps with a teddy bear.",
+          "zh": "她抱著泰迪熊睡覺。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "alive",
+      "pos": "adj.",
+      "zh": "活著的",
+      "forms": [],
+      "collocations": [
+        "stay alive 活著",
+        "feel alive 感到活力"
+      ],
+      "examples": [
+        {
+          "en": "The fish is still alive.",
+          "zh": "這魚還活著。"
+        },
+        {
+          "en": "Music makes me feel alive.",
+          "zh": "音樂讓我感到充滿活力。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "alone",
+      "pos": "adj.",
+      "zh": "獨自的",
+      "forms": [],
+      "collocations": [
+        "live alone 獨居",
+        "leave me alone 別煩我"
+      ],
+      "examples": [
+        {
+          "en": "She lives alone.",
+          "zh": "她獨自生活。"
+        },
+        {
+          "en": "I want to be alone.",
+          "zh": "我想一個人靜靜。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "ancient",
+      "pos": "adj.",
+      "zh": "古老的",
+      "forms": [],
+      "collocations": [
+        "an ancient city 古城",
+        "ancient history 古代史"
+      ],
+      "examples": [
+        {
+          "en": "We visited an ancient temple.",
+          "zh": "我們參觀了一座古廟。"
+        },
+        {
+          "en": "This is an ancient tradition.",
+          "zh": "這是個古老的傳統。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "amazing",
+      "pos": "adj.",
+      "zh": "驚人的、了不起的",
+      "forms": [],
+      "collocations": [
+        "an amazing view 驚人的景色",
+        "truly amazing 真了不起"
+      ],
+      "examples": [
+        {
+          "en": "The show was amazing.",
+          "zh": "這場表演太棒了。"
+        },
+        {
+          "en": "What an amazing story!",
+          "zh": "多麼驚人的故事！"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "broad",
+      "pos": "adj.",
+      "zh": "寬闊的",
+      "forms": [],
+      "collocations": [
+        "broad shoulders 寬肩膀",
+        "a broad river 寬闊的河"
+      ],
+      "examples": [
+        {
+          "en": "He has broad shoulders.",
+          "zh": "他肩膀很寬。"
+        },
+        {
+          "en": "The road is broad and flat.",
+          "zh": "這條路又寬又平。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "calm",
+      "pos": "adj.",
+      "zh": "平靜的",
+      "forms": [],
+      "collocations": [
+        "stay calm 保持冷靜",
+        "a calm sea 平靜的海"
+      ],
+      "examples": [
+        {
+          "en": "Please stay calm.",
+          "zh": "請保持冷靜。"
+        },
+        {
+          "en": "The lake is calm today.",
+          "zh": "今天湖面很平靜。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "careless",
+      "pos": "adj.",
+      "zh": "粗心的",
+      "forms": [],
+      "collocations": [
+        "a careless mistake 粗心的錯誤",
+        "be careless 粗心"
+      ],
+      "examples": [
+        {
+          "en": "It was a careless mistake.",
+          "zh": "那是個粗心的錯誤。"
+        },
+        {
+          "en": "Don't be so careless.",
+          "zh": "別這麼粗心。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "certain",
+      "pos": "adj.",
+      "zh": "確定的",
+      "forms": [
+        "certainly (adv.) 當然"
+      ],
+      "collocations": [
+        "be certain 確定",
+        "a certain day 某一天"
+      ],
+      "examples": [
+        {
+          "en": "I'm certain she'll come.",
+          "zh": "我確定她會來。"
+        },
+        {
+          "en": "Are you certain about this?",
+          "zh": "你對此確定嗎？"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "cheerful",
+      "pos": "adj.",
+      "zh": "開朗的、愉快的",
+      "forms": [],
+      "collocations": [
+        "a cheerful smile 開朗的笑容",
+        "a cheerful mood 愉快的心情"
+      ],
+      "examples": [
+        {
+          "en": "She is always cheerful.",
+          "zh": "她總是很開朗。"
+        },
+        {
+          "en": "He gave me a cheerful greeting.",
+          "zh": "他愉快地跟我打招呼。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "chilly",
+      "pos": "adj.",
+      "zh": "涼颼颼的",
+      "forms": [],
+      "collocations": [
+        "a chilly morning 涼颼颼的早晨",
+        "feel chilly 覺得冷"
+      ],
+      "examples": [
+        {
+          "en": "It's a bit chilly tonight.",
+          "zh": "今晚有點涼。"
+        },
+        {
+          "en": "The wind made me feel chilly.",
+          "zh": "風吹得我覺得冷。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "close",
+      "pos": "adj.",
+      "zh": "靠近的、親近的",
+      "forms": [],
+      "collocations": [
+        "a close friend 摯友",
+        "close to 靠近"
+      ],
+      "examples": [
+        {
+          "en": "We are very close friends.",
+          "zh": "我們是很要好的朋友。"
+        },
+        {
+          "en": "The store is close to my house.",
+          "zh": "那家店離我家很近。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "confident",
+      "pos": "adj.",
+      "zh": "有自信的",
+      "forms": [
+        "confidence (n.) 自信"
+      ],
+      "collocations": [
+        "feel confident 有信心",
+        "a confident smile 自信的笑容"
+      ],
+      "examples": [
+        {
+          "en": "She felt confident before the test.",
+          "zh": "考試前她信心滿滿。"
+        },
+        {
+          "en": "Be confident in yourself.",
+          "zh": "對自己有信心。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "crowded",
+      "pos": "adj.",
+      "zh": "擁擠的",
+      "forms": [],
+      "collocations": [
+        "a crowded train 擁擠的火車",
+        "too crowded 太擠"
+      ],
+      "examples": [
+        {
+          "en": "The bus was very crowded.",
+          "zh": "公車很擠。"
+        },
+        {
+          "en": "The market is crowded on weekends.",
+          "zh": "市場週末很擠。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "daily",
+      "pos": "adj.",
+      "zh": "每日的",
+      "forms": [],
+      "collocations": [
+        "daily life 日常生活",
+        "a daily routine 每日例行"
+      ],
+      "examples": [
+        {
+          "en": "Exercise is part of my daily life.",
+          "zh": "運動是我日常的一部分。"
+        },
+        {
+          "en": "She keeps a daily journal.",
+          "zh": "她每天寫日記。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "different",
+      "pos": "adj.",
+      "zh": "不同的",
+      "forms": [
+        "difference (n.) 差異"
+      ],
+      "collocations": [
+        "totally different 完全不同",
+        "different from 與…不同"
+      ],
+      "examples": [
+        {
+          "en": "We have different opinions.",
+          "zh": "我們有不同的意見。"
+        },
+        {
+          "en": "This one is different from that one.",
+          "zh": "這個和那個不一樣。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "double",
+      "pos": "adj.",
+      "zh": "雙倍的、兩個的",
+      "forms": [],
+      "collocations": [
+        "a double room 雙人房",
+        "double the size 兩倍大"
+      ],
+      "examples": [
+        {
+          "en": "We booked a double room.",
+          "zh": "我們訂了雙人房。"
+        },
+        {
+          "en": "He ordered a double cheeseburger.",
+          "zh": "他點了個雙層起司堡。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "eager",
+      "pos": "adj.",
+      "zh": "渴望的、熱切的",
+      "forms": [],
+      "collocations": [
+        "eager to learn 渴望學習",
+        "an eager student 積極的學生"
+      ],
+      "examples": [
+        {
+          "en": "She is eager to learn English.",
+          "zh": "她渴望學英文。"
+        },
+        {
+          "en": "The kids are eager to play.",
+          "zh": "孩子們迫不及待想玩。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "electric",
+      "pos": "adj.",
+      "zh": "電的",
+      "forms": [],
+      "collocations": [
+        "an electric car 電動車",
+        "electric power 電力"
+      ],
+      "examples": [
+        {
+          "en": "They bought an electric car.",
+          "zh": "他們買了輛電動車。"
+        },
+        {
+          "en": "This is an electric fan.",
+          "zh": "這是台電風扇。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "equal",
+      "pos": "adj.",
+      "zh": "平等的、相等的",
+      "forms": [],
+      "collocations": [
+        "equal rights 平等的權利",
+        "equal to 等於"
+      ],
+      "examples": [
+        {
+          "en": "Everyone should have equal rights.",
+          "zh": "每個人都該有平等的權利。"
+        },
+        {
+          "en": "Two plus two is equal to four.",
+          "zh": "二加二等於四。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "exact",
+      "pos": "adj.",
+      "zh": "精確的",
+      "forms": [
+        "exactly (adv.) 確切地"
+      ],
+      "collocations": [
+        "the exact time 確切的時間",
+        "an exact number 精確的數字"
+      ],
+      "examples": [
+        {
+          "en": "What's the exact time?",
+          "zh": "確切時間是幾點？"
+        },
+        {
+          "en": "I need the exact address.",
+          "zh": "我需要確切的地址。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "fantastic",
+      "pos": "adj.",
+      "zh": "極好的",
+      "forms": [],
+      "collocations": [
+        "a fantastic idea 很棒的點子",
+        "look fantastic 看起來超棒"
+      ],
+      "examples": [
+        {
+          "en": "You did a fantastic job.",
+          "zh": "你做得太棒了。"
+        },
+        {
+          "en": "The food was fantastic.",
+          "zh": "食物超好吃。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "flat",
+      "pos": "adj.",
+      "zh": "平的",
+      "forms": [],
+      "collocations": [
+        "a flat surface 平面",
+        "flat ground 平地"
+      ],
+      "examples": [
+        {
+          "en": "The land here is flat.",
+          "zh": "這裡的地很平。"
+        },
+        {
+          "en": "We need a flat surface to write on.",
+          "zh": "我們需要一個平面來寫字。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "global",
+      "pos": "adj.",
+      "zh": "全球的",
+      "forms": [],
+      "collocations": [
+        "global warming 全球暖化",
+        "a global problem 全球性問題"
+      ],
+      "examples": [
+        {
+          "en": "Global warming is a serious problem.",
+          "zh": "全球暖化是個嚴重的問題。"
+        },
+        {
+          "en": "English is a global language.",
+          "zh": "英語是全球語言。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "golden",
+      "pos": "adj.",
+      "zh": "金色的",
+      "forms": [],
+      "collocations": [
+        "golden hair 金髮",
+        "a golden ring 金戒指"
+      ],
+      "examples": [
+        {
+          "en": "The field turned golden in autumn.",
+          "zh": "田野在秋天變成金黃色。"
+        },
+        {
+          "en": "She has golden hair.",
+          "zh": "她有一頭金髮。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "grand",
+      "pos": "adj.",
+      "zh": "宏偉的、盛大的",
+      "forms": [],
+      "collocations": [
+        "a grand hotel 豪華飯店",
+        "a grand opening 盛大開幕"
+      ],
+      "examples": [
+        {
+          "en": "They stayed at a grand hotel.",
+          "zh": "他們住在一家豪華飯店。"
+        },
+        {
+          "en": "It was a grand celebration.",
+          "zh": "那是場盛大的慶典。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "ill",
+      "pos": "adj.",
+      "zh": "生病的",
+      "forms": [
+        "illness (n.) 疾病"
+      ],
+      "collocations": [
+        "feel ill 覺得不舒服",
+        "seriously ill 病得很重"
+      ],
+      "examples": [
+        {
+          "en": "She felt ill this morning.",
+          "zh": "她今早覺得不舒服。"
+        },
+        {
+          "en": "He has been ill for a week.",
+          "zh": "他病了一週。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "lovely",
+      "pos": "adj.",
+      "zh": "可愛的、美好的",
+      "forms": [],
+      "collocations": [
+        "a lovely day 美好的一天",
+        "a lovely garden 可愛的花園"
+      ],
+      "examples": [
+        {
+          "en": "What a lovely day!",
+          "zh": "多美好的一天！"
+        },
+        {
+          "en": "She has a lovely smile.",
+          "zh": "她笑容很美。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "silly",
+      "pos": "adj.",
+      "zh": "傻的、愚蠢的",
+      "forms": [],
+      "collocations": [
+        "a silly mistake 愚蠢的錯誤",
+        "don't be silly 別傻了"
+      ],
+      "examples": [
+        {
+          "en": "That was a silly question.",
+          "zh": "那是個傻問題。"
+        },
+        {
+          "en": "Don't be silly!",
+          "zh": "別傻了！"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "smart",
+      "pos": "adj.",
+      "zh": "聰明的",
+      "forms": [],
+      "collocations": [
+        "a smart kid 聰明的孩子",
+        "a smart phone 智慧型手機"
+      ],
+      "examples": [
+        {
+          "en": "She is a smart student.",
+          "zh": "她是個聰明的學生。"
+        },
+        {
+          "en": "That was a smart choice.",
+          "zh": "那是個聰明的選擇。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "smooth",
+      "pos": "adj.",
+      "zh": "平滑的、順利的",
+      "forms": [],
+      "collocations": [
+        "a smooth surface 光滑的表面",
+        "a smooth ride 平穩的路程"
+      ],
+      "examples": [
+        {
+          "en": "The baby's skin is smooth.",
+          "zh": "寶寶的皮膚很光滑。"
+        },
+        {
+          "en": "We had a smooth flight.",
+          "zh": "我們的飛行很平穩。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "sour",
+      "pos": "adj.",
+      "zh": "酸的",
+      "forms": [],
+      "collocations": [
+        "a sour taste 酸味",
+        "sour milk 酸掉的牛奶"
+      ],
+      "examples": [
+        {
+          "en": "The lemon tastes sour.",
+          "zh": "檸檬嚐起來很酸。"
+        },
+        {
+          "en": "The milk has gone sour.",
+          "zh": "牛奶酸掉了。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "special",
+      "pos": "adj.",
+      "zh": "特別的",
+      "forms": [],
+      "collocations": [
+        "a special day 特別的日子",
+        "something special 特別的東西"
+      ],
+      "examples": [
+        {
+          "en": "Today is a special day.",
+          "zh": "今天是個特別的日子。"
+        },
+        {
+          "en": "She made a special dinner.",
+          "zh": "她做了頓特別的晚餐。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "spicy",
+      "pos": "adj.",
+      "zh": "辣的",
+      "forms": [],
+      "collocations": [
+        "spicy food 辣的食物",
+        "too spicy 太辣"
+      ],
+      "examples": [
+        {
+          "en": "I love spicy food.",
+          "zh": "我愛吃辣。"
+        },
+        {
+          "en": "This soup is too spicy.",
+          "zh": "這湯太辣了。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "sweet",
+      "pos": "adj.",
+      "zh": "甜的、貼心的",
+      "forms": [],
+      "collocations": [
+        "a sweet taste 甜味",
+        "a sweet person 貼心的人"
+      ],
+      "examples": [
+        {
+          "en": "The cake is very sweet.",
+          "zh": "這蛋糕很甜。"
+        },
+        {
+          "en": "That's so sweet of you.",
+          "zh": "你真貼心。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "wooden",
+      "pos": "adj.",
+      "zh": "木製的",
+      "forms": [],
+      "collocations": [
+        "a wooden chair 木椅",
+        "a wooden house 木屋"
+      ],
+      "examples": [
+        {
+          "en": "They live in a wooden house.",
+          "zh": "他們住在木屋裡。"
+        },
+        {
+          "en": "She bought a wooden toy.",
+          "zh": "她買了個木製玩具。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "anyway",
+      "pos": "adv.",
+      "zh": "反正、無論如何",
+      "forms": [],
+      "collocations": [
+        "thanks anyway 還是謝謝你",
+        "anyway, let's go 總之，走吧"
+      ],
+      "examples": [
+        {
+          "en": "It's raining, but let's go anyway.",
+          "zh": "下雨了，但我們還是去吧。"
+        },
+        {
+          "en": "Thanks anyway.",
+          "zh": "還是謝謝你。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "anywhere",
+      "pos": "adv.",
+      "zh": "任何地方",
+      "forms": [],
+      "collocations": [
+        "go anywhere 去任何地方",
+        "not anywhere 哪裡都不"
+      ],
+      "examples": [
+        {
+          "en": "You can sit anywhere.",
+          "zh": "你可以坐任何地方。"
+        },
+        {
+          "en": "I can't find it anywhere.",
+          "zh": "我到處都找不到。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "away",
+      "pos": "adv.",
+      "zh": "遠離、離開",
+      "forms": [],
+      "collocations": [
+        "go away 走開",
+        "far away 遠方"
+      ],
+      "examples": [
+        {
+          "en": "The beach is not far away.",
+          "zh": "海灘離這不遠。"
+        },
+        {
+          "en": "Please go away.",
+          "zh": "請走開。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "besides",
+      "pos": "adv.",
+      "zh": "此外",
+      "forms": [],
+      "collocations": [
+        "besides, it's late 而且很晚了",
+        "and besides 再說"
+      ],
+      "examples": [
+        {
+          "en": "I'm tired; besides, it's late.",
+          "zh": "我累了，而且很晚了。"
+        },
+        {
+          "en": "Besides, the price is too high.",
+          "zh": "再說，價格也太高。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "certainly",
+      "pos": "adv.",
+      "zh": "當然、的確",
+      "forms": [],
+      "collocations": [
+        "certainly not 當然不",
+        "most certainly 千真萬確"
+      ],
+      "examples": [
+        {
+          "en": "Certainly, I'll help you.",
+          "zh": "當然，我會幫你。"
+        },
+        {
+          "en": "She is certainly right.",
+          "zh": "她的確是對的。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "everywhere",
+      "pos": "adv.",
+      "zh": "到處",
+      "forms": [],
+      "collocations": [
+        "look everywhere 到處找",
+        "everywhere I go 我到之處"
+      ],
+      "examples": [
+        {
+          "en": "I looked everywhere for it.",
+          "zh": "我到處找它。"
+        },
+        {
+          "en": "There were people everywhere.",
+          "zh": "到處都是人。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "hardly",
+      "pos": "adv.",
+      "zh": "幾乎不",
+      "forms": [],
+      "collocations": [
+        "hardly ever 幾乎從不",
+        "hardly any 幾乎沒有"
+      ],
+      "examples": [
+        {
+          "en": "I can hardly hear you.",
+          "zh": "我幾乎聽不到你。"
+        },
+        {
+          "en": "She hardly ever eats meat.",
+          "zh": "她幾乎不吃肉。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "however",
+      "pos": "adv.",
+      "zh": "然而",
+      "forms": [],
+      "collocations": [
+        "however, it's true 然而這是真的",
+        "however hard 無論多難"
+      ],
+      "examples": [
+        {
+          "en": "It's expensive; however, it's worth it.",
+          "zh": "它很貴，然而值得。"
+        },
+        {
+          "en": "However, I still disagree.",
+          "zh": "然而，我還是不同意。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "meanwhile",
+      "pos": "adv.",
+      "zh": "同時",
+      "forms": [],
+      "collocations": [
+        "meanwhile, she waited 同時她在等",
+        "in the meanwhile 在此期間"
+      ],
+      "examples": [
+        {
+          "en": "Meanwhile, I'll make dinner.",
+          "zh": "同時，我來做晚餐。"
+        },
+        {
+          "en": "He read a book; meanwhile, she slept.",
+          "zh": "他看書，同時她在睡覺。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "mostly",
+      "pos": "adv.",
+      "zh": "大部分、主要",
+      "forms": [],
+      "collocations": [
+        "mostly cloudy 大致多雲",
+        "mostly young 大多年輕"
+      ],
+      "examples": [
+        {
+          "en": "The guests were mostly students.",
+          "zh": "客人大多是學生。"
+        },
+        {
+          "en": "It's mostly sunny today.",
+          "zh": "今天大致晴朗。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "nowhere",
+      "pos": "adv.",
+      "zh": "無處、哪裡都不",
+      "forms": [],
+      "collocations": [
+        "nowhere to go 無處可去",
+        "nowhere near 遠遠不及"
+      ],
+      "examples": [
+        {
+          "en": "There was nowhere to sit.",
+          "zh": "沒地方坐。"
+        },
+        {
+          "en": "The dog was nowhere to be found.",
+          "zh": "那隻狗到處都找不到。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "somewhere",
+      "pos": "adv.",
+      "zh": "某處",
+      "forms": [],
+      "collocations": [
+        "somewhere quiet 安靜的地方",
+        "somewhere else 別的地方"
+      ],
+      "examples": [
+        {
+          "en": "Let's go somewhere quiet.",
+          "zh": "我們找個安靜的地方吧。"
+        },
+        {
+          "en": "I've seen him somewhere before.",
+          "zh": "我以前在哪裡見過他。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "therefore",
+      "pos": "adv.",
+      "zh": "因此",
+      "forms": [],
+      "collocations": [
+        "therefore, we left 因此我們離開了",
+        "and therefore 所以"
+      ],
+      "examples": [
+        {
+          "en": "It was late; therefore, we went home.",
+          "zh": "很晚了，因此我們回家了。"
+        },
+        {
+          "en": "She was sick and therefore stayed home.",
+          "zh": "她生病了，所以待在家。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "twice",
+      "pos": "adv.",
+      "zh": "兩次",
+      "forms": [],
+      "collocations": [
+        "twice a week 一週兩次",
+        "twice as much 兩倍多"
+      ],
+      "examples": [
+        {
+          "en": "I brush my teeth twice a day.",
+          "zh": "我一天刷兩次牙。"
+        },
+        {
+          "en": "I've seen that movie twice.",
+          "zh": "那部電影我看過兩次。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    },
+    {
+      "word": "unfortunately",
+      "pos": "adv.",
+      "zh": "不幸地、可惜",
+      "forms": [],
+      "collocations": [
+        "unfortunately not 可惜不",
+        "unfortunately late 不巧遲到"
+      ],
+      "examples": [
+        {
+          "en": "Unfortunately, the shop was closed.",
+          "zh": "不巧，店關門了。"
+        },
+        {
+          "en": "Unfortunately, we lost the game.",
+          "zh": "可惜我們輸了比賽。"
+        }
+      ],
+      "image": null,
+      "audio": null
+    }
+  ]
+}
