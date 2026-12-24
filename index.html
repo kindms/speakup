@@ -45,7 +45,10 @@ button{font-family:inherit}
 .hint{margin-top:18px;color:var(--sub);font-size:14px}
 .pos{color:var(--sub);font-weight:600;font-size:16px;margin-left:4px}
 
-.face-back .img{width:100%;height:170px;object-fit:cover;border-radius:12px;background:var(--line);margin-bottom:14px}
+.face-back .img{position:relative;width:100%;height:170px;border-radius:12px;overflow:hidden;background:var(--line);margin-bottom:14px;display:flex;align-items:center;justify-content:center}
+.face-back .img img{width:100%;height:100%;object-fit:cover}
+.face-back .img .emo{font-size:88px;line-height:1}
+.face-back .img a{position:absolute;right:6px;bottom:6px;font-size:11px;color:#fff;background:rgba(0,0,0,.55);padding:2px 7px;border-radius:8px;text-decoration:none}
 .headline{font-size:24px;font-weight:800;margin-bottom:4px}
 .zh{font-size:18px;color:var(--ink);margin-bottom:12px}
 .blk{margin-top:12px}
@@ -178,7 +181,7 @@ button{font-family:inherit}
         </div>
         <!-- BACK -->
         <div class="face-back hidden" id="face-back">
-          <img class="img" id="b-img" alt="">
+          <div class="img" id="b-img"></div>
           <div class="headline"><span id="b-word">word</span><span class="pos" id="b-pos"></span></div>
           <div class="zh" id="b-zh"></div>
           <div class="blk hidden" id="blk-forms"><h4>詞性變化</h4><div class="li" id="b-forms"></div></div>
@@ -327,15 +330,42 @@ function showFront(){
   playWord(c.word);
   preloadImages();
 }
-function imgURL(word){ return "https://loremflickr.com/400/300/"+encodeURIComponent(word)+"?lock="+seed(word); }
-function seed(s){ let h=0; for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0; return h%1000; }
+// 單字配圖：data/images.json 存挑過的照片 [網址, 維基百科條目] 或表情符號；
+// 自己匯入的單字不在表裡，才臨時去維基百科查。查不到或載入失敗就顯示 📖。
+let imgMap=null;
+const imgReady=fetch("data/images.json").then(r=>r.json()).then(d=>{imgMap=d;}).catch(()=>{imgMap={};});
+async function findImage(word){
+  await imgReady;
+  const k=word.toLowerCase();
+  if(Object.hasOwn(imgMap,k)) return imgMap[k];
+  let hit="📖";
+  try{
+    const r=await fetch("https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&prop=pageimages|pageprops&ppprop=disambiguation&pithumbsize=400&titles="+encodeURIComponent(word));
+    const p=Object.values((await r.json()).query.pages)[0];
+    if(p.thumbnail && !(p.pageprops && "disambiguation" in p.pageprops)) hit=[p.thumbnail.source,p.title];
+  }catch(e){ return hit; }   // 網路斷了不記住，下次再查
+  return imgMap[k]=hit;
+}
+async function showImage(word){
+  const box=$("b-img"); box.dataset.word=word; box.textContent="";
+  const v=await findImage(word);
+  if(box.dataset.word!==word) return;          // 等待期間已經換下一張卡
+  box.textContent="";
+  const emoji=t=>{ const s=document.createElement("span"); s.className="emo"; s.textContent=t; box.replaceChildren(s); };
+  if(typeof v==="string") return emoji(v);
+  const im=new Image(); im.alt=word; im.src=v[0];
+  im.onerror=()=>{ if(box.dataset.word===word) emoji("📖"); };
+  const a=document.createElement("a"); a.textContent="圖：Wikipedia"; a.target="_blank"; a.rel="noopener";
+  a.href="https://en.wikipedia.org/wiki/"+encodeURIComponent(v[1].replace(/ /g,"_"));
+  box.append(im,a);
+}
 function preloadImages(){
-  for(let i=1;i<=3;i++){ const c=cardMap[queue[i]]; if(c){ const im=new Image(); im.src=imgURL(c.word); } }
+  for(let i=1;i<=3;i++){ const c=cardMap[queue[i]]; if(c) findImage(c.word).then(v=>{ if(typeof v!=="string") new Image().src=v[0]; }); }
 }
 function showBack(){
   flipped=true;
   const c=current(); if(!c)return;
-  $("b-img").src=imgURL(c.word);
+  showImage(c.word);
   $("b-word").textContent=c.word;
   $("b-pos").textContent=c.pos?(" "+c.pos):"";
   $("b-zh").textContent=c.zh||"";
@@ -490,7 +520,7 @@ function importCSV(file){
 /* ---------------- events ---------------- */
 $("start-btn").onclick=()=>{ if(window._saved){ const s=window._saved; queue=s.queue;stats=s.stats;total=s.total; startSession(false);} else startSession(true); };
 $("restart-btn").onclick=()=>doneAction();
-$("card").onclick=e=>{ if(e.target.closest(".spk"))return; flip(); };
+$("card").onclick=e=>{ if(e.target.closest(".spk,a"))return; flip(); };
 $("f-spk").onclick=e=>{ e.stopPropagation(); playWord(current().word); };
 $("b-ex").addEventListener("click",e=>{ const b=e.target.closest(".spk"); if(b){ e.stopPropagation(); tts(b.dataset.say);} });
 document.querySelectorAll(".grade").forEach(b=>b.onclick=()=>grade(b.dataset.grade));
